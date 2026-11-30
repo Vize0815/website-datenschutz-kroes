@@ -3,3 +3,7 @@ node_modules/
 .claude/
 skills-lock.json
 _linkedin-dashboard.html
+cf-worker/.wrangler/
+cf-worker/wrangler.toml
+CLAUDE.md
+ionos.yml

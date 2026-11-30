@@ -1,7 +1,0 @@
-name = "brevo-newsletter-proxy"
-main = "worker.js"
-compatibility_date = "2024-01-01"
-workers_dev = true
-
-# Secret BREVO_API_KEY liegt bei Cloudflare (wrangler secret put BREVO_API_KEY).
-# Kein KV Speicher gebunden: Die Live Version nutzt keinen.
