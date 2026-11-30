@@ -82,6 +82,9 @@ Options -Indexes
   # Portraet als PNG ersetzt durch JPG, alte Links aus Vorschauen (27.11.2026)
   RewriteRule ^alexander-kroes\.png$ /alexander-kroes.jpg [R=301,L]
 
+  # Beitrag Blackout durch KI Angriff entfernt (30.11.2026)
+  RewriteRule ^datenschutz-blog/blackout-ki-angriffe-kritische-infrastruktur(/.*)?$ /datenschutz-blog/ [R=301,L]
+
   # 951 Impr. | Position 25,5
   RewriteRule ^downloads/?$ /downloads.html [R=301,L]
 
