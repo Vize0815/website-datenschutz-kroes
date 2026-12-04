@@ -314,6 +314,10 @@
     .setup-band__price-item { background: var(--color-surface); border-radius: var(--radius-md); padding: 12px 16px; text-align: center; min-width: 90px; }
     .setup-band__price-tier { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-gold); margin-bottom: 2px; }
     .setup-band__price-amount { font-size: 16px; font-weight: 600; color: var(--color-navy); }
+    .setup-band--follow { margin-top: 16px; }
+    .setup-band__list { list-style: none; margin: 4px 0 10px; padding: 0; display: grid; gap: 6px; }
+    .setup-band__list li { position: relative; padding-left: 16px; font-size: 13.5px; color: var(--color-navy); line-height: 1.5; }
+    .setup-band__list li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--color-gold); }
 
     /* ===== SCOPE (Im Paket / Nicht enthalten) ===== */
     .scope__layout { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
@@ -1195,6 +1199,33 @@
             <div class="setup-band__price-item">
               <p class="setup-band__price-tier">XL</p>
               <p class="setup-band__price-amount">individuell</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- KI Zusatzmodul Band -->
+        <div class="setup-band setup-band--follow">
+          <div class="setup-band__icon">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <rect x="5" y="5" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M8 2v3M12 2v3M8 15v3M12 15v3M2 8h3M2 12h3M15 8h3M15 12h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="setup-band__content">
+            <p class="setup-band__label">KI Zusatzmodul · einmalig</p>
+            <p class="setup-band__title">Für Plattformen mit KI Verarbeitung</p>
+            <ul class="setup-band__list">
+              <li>Datenschutz Folgenabschätzung vollständig für KI Funktionen und Postfachanbindung</li>
+              <li>AVV für Ihre Nutzer inklusive Liste der Unterauftragsverarbeiter</li>
+              <li>Überarbeitung der Datenschutzerklärung</li>
+              <li>Prüfung der Unterauftragsverarbeiter über das Paketkontingent hinaus</li>
+            </ul>
+            <p class="setup-band__text">Warum zusätzlich: Paket S ist auf klassische Unternehmen bis 20 Beschäftigte ausgelegt. KI Verarbeitung mit Drittlandbezug, Zugriff auf Postfächer und zahlreiche Unterauftragsverarbeiter erfordern diesen zusätzlichen Umfang.</p>
+          </div>
+          <div class="setup-band__prices">
+            <div class="setup-band__price-item">
+              <p class="setup-band__price-tier">Preis</p>
+              <p class="setup-band__price-amount">auf Anfrage</p>
             </div>
           </div>
         </div>
