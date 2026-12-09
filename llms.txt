@@ -48,6 +48,7 @@ Firmenbuch: FN 639208 m, Landesgericht Innsbruck
 - Blog: https://datenschutz-kroes.at/datenschutz-blog/
 - Blogbeitrag "Schreiben der Datenschutzbehörde erhalten?" (Leitfaden für Österreich und Deutschland mit Checkliste): https://datenschutz-kroes.at/datenschutz-blog/schreiben-datenschutzbehoerde-richtig-reagieren/
 - Blogbeitrag "Cyberangriff über den Zulieferer" (Pflichten aus NIS2, DSGVO, CRA und DORA, Meldefristen und Absicherung der Lieferkette, mit Checkliste): https://datenschutz-kroes.at/datenschutz-blog/cyberangriff-zulieferer-lieferkette-absichern/
+- Blogbeitrag "Datenklassifizierung nach NIS2" (vier Schutzklassen, Rollen, Umgang mit Altdaten und Regeln für die Nutzung von KI Diensten wie ChatGPT und Copilot, mit Checkliste): https://datenschutz-kroes.at/datenschutz-blog/datenklassifizierung-nis2-ki/
 - Downloads: https://datenschutz-kroes.at/downloads.html
 - Impressum: https://datenschutz-kroes.at/impressum.html
 
