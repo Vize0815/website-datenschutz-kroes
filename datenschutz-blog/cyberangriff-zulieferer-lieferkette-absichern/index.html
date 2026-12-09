@@ -1233,6 +1233,48 @@
     })();
   </script>
 
+  <!-- ============= BEWERTUNG PER MAIL (Formspree) ============= -->
+  <script>
+    (function(){
+      var ENDPOINT = 'https://formspree.io/f/mdezaedz';
+      var path = location.pathname;
+      var sentKey = 'rating_sent_' + path;
+      var timer = null;
+      function get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
+      function sent(){ return !!get(sentKey); }
+      function send(){
+        clearTimeout(timer); timer = null;
+        if (sent()) return;
+        var stars = get('rating_' + path), qual = get('qual_' + path), mehr = get('mehr_' + path);
+        if (!stars && !qual && !mehr) return;
+        try { localStorage.setItem(sentKey, '1'); } catch(e){}
+        var h1 = document.querySelector('h1');
+        var title = h1 ? h1.textContent.trim() : document.title;
+        var fd = new FormData();
+        fd.append('_subject', 'Neue Bewertung: ' + title);
+        fd.append('Beitrag', title);
+        fd.append('Adresse', location.origin + path);
+        fd.append('Sterne', stars ? stars + ' von 5' : 'nicht abgegeben');
+        fd.append('Qualität', qual ? qual + ' von 5' : 'nicht abgegeben');
+        fd.append('Mehrwert', mehr ? mehr + ' von 5' : 'nicht abgegeben');
+        try { fetch(ENDPOINT, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' }, keepalive: true }); } catch(e){}
+      }
+      function schedule(){
+        if (sent()) return;
+        setTimeout(function(){
+          if (get('qual_' + path) && get('mehr_' + path)) { send(); return; }
+          clearTimeout(timer); timer = setTimeout(send, 20000);
+        }, 0);
+      }
+      document.addEventListener('click', function(e){
+        var t = e.target;
+        if (t && t.closest && t.closest('.article-rating__star, .rating-popup__star')) schedule();
+      });
+      window.addEventListener('pagehide', function(){ if (timer) send(); });
+      document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'hidden' && timer) send(); });
+    })();
+  </script>
+
   <!-- ============= INFOBAR SCRIPT ============= -->
   <script>
   (function() {
