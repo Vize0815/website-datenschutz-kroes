@@ -1133,6 +1133,28 @@
       document.addEventListener('visibilitychange', function(){ if (document.visibilityState === 'hidden' && timer) send(); });
     })();
   </script>
+  <!-- ============= BEWERTUNG DURCHSCHNITT (bewertungen.json) ============= -->
+  <script>
+    (function(){
+      var el = document.getElementById('articleRating');
+      if (!el || !window.fetch) return;
+      var slug = location.pathname.split('/').filter(function(p){ return p && p !== 'index.html'; }).pop();
+      fetch('/datenschutz-blog/bewertungen.json', { cache: 'no-cache' })
+        .then(function(r){ return r.ok ? r.json() : null; })
+        .then(function(d){
+          var e = d && d[slug];
+          if (!e || !e.anzahl || e.anzahl < 3) return;
+          var avg = (e.summe / e.anzahl).toFixed(1).replace('.', ',');
+          var s = document.createElement('span');
+          s.className = 'article-rating__avg';
+          s.style.cssText = 'font-family:var(--font-mono);font-size:11px;letter-spacing:0.04em;color:var(--color-slate-light);margin-top:4px;white-space:nowrap;';
+          s.textContent = avg + ' von 5 \u00b7 ' + e.anzahl + ' Bewertungen';
+          s.setAttribute('aria-label', 'Durchschnitt ' + avg + ' von 5 Sternen aus ' + e.anzahl + ' Bewertungen');
+          el.parentNode.appendChild(s);
+        })
+        .catch(function(){});
+    })();
+  </script>
 
   <!-- ============= INFOBAR SCRIPT ============= -->
   <script>
