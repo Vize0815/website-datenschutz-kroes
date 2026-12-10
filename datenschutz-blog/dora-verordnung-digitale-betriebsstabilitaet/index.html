@@ -1140,9 +1140,11 @@
           var avg = (e.summe / e.anzahl).toFixed(1).replace('.', ',');
           var s = document.createElement('span');
           s.className = 'article-rating__avg';
-          s.style.cssText = 'font-family:var(--font-mono);font-size:11px;letter-spacing:0.04em;color:var(--color-slate-light);margin-top:4px;white-space:nowrap;';
+          s.style.cssText = 'position:absolute;left:0;top:100%;margin-top:3px;line-height:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:0.04em;color:var(--color-slate-light);white-space:nowrap;';
           s.textContent = avg + ' von 5 \u00b7 ' + e.anzahl + ' Bewertungen';
           s.setAttribute('aria-label', 'Durchschnitt ' + avg + ' von 5 Sternen aus ' + e.anzahl + ' Bewertungen');
+          el.parentNode.style.position = 'relative';
+          var meta = el.closest('.article-header__meta'); if (meta) meta.style.paddingBottom = '34px';
           el.parentNode.appendChild(s);
         })
         .catch(function(){});
