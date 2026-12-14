@@ -354,6 +354,15 @@
     .press-item__date { display: flex; align-items: baseline; gap: 8px; font-family: var(--font-mono); color: var(--color-navy); }
     .press-item__day { font-family: var(--font-sans); font-weight: 300; font-variant-numeric: tabular-nums; font-size: 40px; line-height: 1; letter-spacing: -0.03em; }
     .press-item__year { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-slate); }
+    .press-item__day { display: inline-block; }
+    .press-item__day::after { content: ""; display: block; height: 2px; margin-top: 10px; background: var(--color-gold); transform-origin: left center; }
+    /* Animation nur mit JS und ohne reduzierte Bewegung, sonst statisch sichtbar */
+    .press--anim .press-item__day { opacity: 0; transform: translateY(16px); transition: opacity 600ms ease, transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+    .press--anim .press-item__day::after { transform: scaleX(0); transition: transform 800ms cubic-bezier(0.65, 0, 0.35, 1) 300ms; }
+    .press--anim .press-item__year { opacity: 0; transition: opacity 500ms ease 650ms; }
+    .press--anim .is-in .press-item__day { opacity: 1; transform: none; }
+    .press--anim .is-in .press-item__day::after { transform: scaleX(1); }
+    .press--anim .is-in .press-item__year { opacity: 1; }
     .press-item__meta { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-slate); margin-bottom: 10px; }
     .press-item__title { font-size: clamp(20px, 2.4vw, 26px); font-weight: 500; line-height: 1.3; letter-spacing: -0.01em; color: var(--color-navy); margin-bottom: 12px; }
     .press-item__teaser { font-size: 15px; font-weight: 300; line-height: 1.75; color: var(--color-slate); margin-bottom: 18px; max-width: 680px; }
@@ -622,6 +631,18 @@
       <p class="press__archive">Alle Meldungen im <a href="https://www.openpr.de/pressemitteilungen/datenschutz-kroes-0234158/" target="_blank" rel="noopener">openPR Archiv von Datenschutz Kroes</a>.</p>
     </div>
   </section>
+
+  <script>
+    (function () {
+      var list = document.querySelector(".press");
+      if (!list || !("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      list.classList.add("press--anim");
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+      }, { threshold: 0.35 });
+      list.querySelectorAll(".press-item").forEach(function (el) { io.observe(el); });
+    })();
+  </script>
 
   <!-- ===== FOOTER ===== -->
     <footer class="footer" aria-label="Footer">
