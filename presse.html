@@ -362,9 +362,14 @@
     .press__archive { margin-top: 28px; font-size: 14px; color: var(--color-slate); }
     .press__archive a { color: var(--color-prussian); text-decoration: underline; text-underline-offset: 3px; }
     .press__archive a:hover { color: var(--color-navy); }
+    .press-item__preview { display: inline-flex; flex-direction: column; gap: 10px; width: min(100%, 320px); justify-self: start; }
+    .press-item__preview img { width: 100%; height: auto; aspect-ratio: 2400 / 1500; object-fit: cover; border: 1px solid var(--color-mist); border-radius: var(--radius-sm); box-shadow: var(--shadow-card); transition: transform var(--transition-base), box-shadow var(--transition-base); }
+    .press-item__preview:hover img, .press-item__preview:focus-visible img { transform: translateY(-3px); box-shadow: var(--shadow-elevated); }
+    .press-item__preview-label { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-prussian); }
+    .press-item__preview:hover .press-item__preview-label { color: var(--color-navy); }
     @media (min-width: 769px) {
       .press { padding: 16px 0 96px; }
-      .press-item { grid-template-columns: 200px 1fr; gap: 40px; padding: 44px 0; }
+      .press-item { grid-template-columns: 200px 1fr 260px; gap: 40px; padding: 44px 0; }
       .press-item__date { flex-direction: column; gap: 6px; }
       .press-item__day { font-size: 36px; }
     }
@@ -593,6 +598,11 @@
               <p class="press-item__teaser">NIS2 verlangt nachweisbare Cybersicherheit, die Belegschaft arbeitet längst mit KI Werkzeugen und die Budgets für 2027 sind knapp. Warum drei getrennte Projekte dabei Lücken erzeugen und wie Geschäftsführungen die Themen gemeinsam steuern.</p>
               <a href="https://www.openpr.de/news/1334568/Drei-Baustellen-ein-Budget-NIS2-KI-und-Kostendruck.html" class="press-item__link" target="_blank" rel="noopener">Auf openPR lesen <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5"/></svg><span class="sr-only"> (öffnet in neuem Tab)</span></a>
             </div>
+            <a href="downloads.html#presse" class="press-item__preview">
+              <img src="presse/NIS2-KI-Kostendruck.webp" alt="" width="2400" height="1500" loading="lazy" decoding="async">
+              <span class="press-item__preview-label">PDF herunterladen <svg width="12" height="12" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 1v8M3 7l4 4 4-4M2 12h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="sr-only">: Pressemitteilung Drei Baustellen, ein Budget, im Downloadbereich</span>
+            </a>
           </li>
           <li class="press-item">
             <p class="press-item__date"><time datetime="2026-01-08"><span class="press-item__day">08.01.</span> <span class="press-item__year">2026</span></time></p>
