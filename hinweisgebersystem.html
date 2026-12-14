@@ -1138,19 +1138,20 @@
   <script>
     // Mobile navigation
     const hamburger = document.getElementById('hamburger');
-    const mobileOverlay = document.getElementById('mobileOverlay');
+    const mobileOverlay = document.getElementById('mobile-overlay');
     hamburger.addEventListener('click', function() {
       const isOpen = hamburger.getAttribute('aria-expanded') === 'true';
       hamburger.setAttribute('aria-expanded', !isOpen);
       hamburger.classList.toggle('open');
       mobileOverlay.classList.toggle('open');
     });
+    function closeMobileNav() {
+      hamburger.setAttribute('aria-expanded', 'false');
+      hamburger.classList.remove('open');
+      mobileOverlay.classList.remove('open');
+    }
     mobileOverlay.querySelectorAll('a, button').forEach(item => {
-      item.addEventListener('click', () => {
-        hamburger.setAttribute('aria-expanded', 'false');
-        hamburger.classList.remove('open');
-        mobileOverlay.classList.remove('open');
-      });
+      item.addEventListener('click', closeMobileNav);
     });
   </script>
 
