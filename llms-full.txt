@@ -1,10 +1,11 @@
 # Datenschutz Kroes
 
-> Externer Datenschutzbeauftragter (DSB) für KMU & Mittelstand in Tirol, Salzburg, Rosenheim und München. Inhaber Alexander Kroes übernimmt die rechtliche Verantwortung für DSGVO-Compliance, Mitarbeiterschulungen, Verarbeitungsverzeichnis, Datenschutz-Folgenabschätzung und Incident Response — persönlich, zertifiziert und mit festen Monatspauschalen.
+> Externer Datenschutzbeauftragter (DSB) aus Kufstein für KMU & Mittelstand in Tirol, Salzburg, Rosenheim und München. Inhaber Alexander Kroes übernimmt die rechtliche Verantwortung für DSGVO Compliance, Mitarbeiterschulungen, Verarbeitungsverzeichnis, Datenschutz Folgenabschätzung und Incident Response, persönlich, zertifiziert und mit festen Monatspauschalen.
 
-- **Anbieter:** Alexander Kroes e.U. – Datenschutz Kroes
+- **Anbieter:** Alexander Kroes e.U., Datenschutz Kroes
 - **Adresse:** Glatzham 19, 6252 Breitenbach am Inn, Österreich
-- **Standort/Region:** Kufstein, Tirol
+- **Büro:** Unterer Stadtplatz 11, 6330 Kufstein, Tirol, Österreich
+- **Region:** Kufstein, Wörgl, Innsbruck und ganz Tirol, Salzburg, Rosenheim, München
 - **E-Mail:** info@datenschutz-kroes.at
 - **Website:** https://datenschutz-kroes.at
 - **UID:** ATU81332979
@@ -18,77 +19,119 @@
 
 ---
 
-## Seiten-Übersicht
+## Seitenübersicht
 
-| URL | Titel | Zweck |
+Alle öffentlichen Seiten laut sitemap.xml.
+
+| URL | Titel | Inhalt |
 |---|---|---|
-| `/index.html` | Startseite – Datenschutzbeauftragter für KMU & Mittelstand | Hauptseite mit Hero, Leistungen, Prozess, FAQ, Kontakt, Newsletter |
-| `/datenschutz-flatrate.html` | Datenschutz-Flatrate – Externer DSB ab 290 €/Monat | Pakete & Preise, DSB-Flatrate-Modell mit 4 Tarifen |
-| `/dsgvo-seminar-oesterreich.html` | DSGVO Seminar für Geschäftsführungen in Tirol und Salzburg | DSGVO Seminar nach DSGVO und DSG (Österreich) |
-| `/dsgvo-seminar-deutschland.html` | DSGVO Seminar für Geschäftsführungen in Rosenheim und München | DSGVO Seminar nach DSGVO und BDSG (Deutschland) |
-| `/nis2-seminar-oesterreich.html` | NIS2 Schulung für Geschäftsführungen in Tirol und Salzburg | Pflichtschulung NIS2 Kompakt für Leitungsorgane nach § 31 NISG 2026 (Österreich) |
-| `/nis2-seminar-deutschland.html` | NIS2 Schulung für Geschäftsleitungen in Rosenheim und München | Pflichtschulung für Geschäftsleitungen nach § 38 Abs. 3 BSIG (Deutschland) |
-| `/downloads.html` | Downloads | Kostenlose Checklisten, Leitfäden, Vorlagen (PDF) |
-| `/benennungsurkunde.html` | Benennungsurkunde | Interaktives PDF-Formular zur DSB-Bestellung |
-| `/impressum.html` | Impressum | Rechtliche Pflichtangaben |
-| `/datenschutz.html` | Datenschutzerklärung | Datenschutz-Information nach DSGVO |
-| `/newsletter-leseprobe.html` | Newsflash – Leseprobe | Leseprobe des monatlichen Newsletters |
-| `/datenschutz-blog/schreiben-datenschutzbehoerde-richtig-reagieren/` | Schreiben der Datenschutzbehörde erhalten? Der Leitfaden für Österreich und Deutschland | Blogbeitrag: Reaktion auf Post von der Datenschutzbehörde, mit Checkliste |
+| `/` | Externer Datenschutzbeauftragter Österreich | Externer Datenschutzbeauftragter für KMU & Mittelstand in Tirol, Salzburg, Rosenheim & München. Alexander Kroes, zertifizierter externer DSB. |
+| `/tirol/` | Externer Datenschutzbeauftragter Tirol | Externer Datenschutzbeauftragter für Tiroler KMU. Alexander Kroes, zertifizierter DSB, berät Unternehmen in Innsbruck, Kufstein, Wörgl und ganz Tirol zu DSGVO und DSG. |
+| `/muenchen/` | Externer Datenschutzbeauftragter München | Externer Datenschutzbeauftragter für Münchner KMU. Alexander Kroes, zertifizierter DSB, berät Unternehmen in München, Schwabing, Bogenhausen und dem Großraum München zu DSGVO und BDSG. |
+| `/salzburg/` | Externer Datenschutzbeauftragter Salzburg | Externer Datenschutzbeauftragter für Salzburger KMU. Alexander Kroes, zertifizierter DSB, berät Unternehmen in Salzburg, Hallein und im Salzburger Land zu DSGVO und DSG. |
+| `/rosenheim/` | Externer Datenschutzbeauftragter Rosenheim | Externer Datenschutzbeauftragter für Rosenheimer KMU. Alexander Kroes, zertifizierter DSB, berät Unternehmen in Rosenheim, Wasserburg, Prien und dem bayerischen Oberland zu DSGVO und BDSG. |
+| `/arztpraxen/` | Datenschutzbeauftragter für Arztpraxen | Externer Datenschutzbeauftragter speziell für Arztpraxen. Alexander Kroes berät Ärzte zu DSGVO, BDSG und ärztlicher Schweigepflicht. Patientendaten, Praxissoftware, TI Anbindung und AVV praxisgerecht umgesetzt. |
+| `/handwerk/` | Datenschutzbeauftragter für Handwerksbetriebe | Externer Datenschutzbeauftragter speziell für Handwerksbetriebe. Alexander Kroes berät Handwerker zu DSGVO, BDSG und Kundendatenschutz. WhatsApp, Baustellen Fotos, mobile Geräte und AVV praxisgerecht geregelt. |
+| `/steuerberater/` | Datenschutzbeauftragter für Steuerberater | Externer Datenschutzbeauftragter speziell für Steuerkanzleien. Alexander Kroes berät Steuerberater zu DSGVO, BDSG und Berufsrecht. Mandantendaten, DATEV, AVV und VVT kanzleigerecht umgesetzt. |
+| `/externer-datenschutzbeauftragter/` | Externer Datenschutzbeauftragter: Pflicht, Kosten und Aufgaben | Wann brauchen Sie einen externen Datenschutzbeauftragten? Pflicht nach DSGVO und BDSG. Pakete ab 290 EUR im Monat. Alexander Kroes betreut KMU in Tirol, Salzburg und Bayern. |
+| `/datenschutz-flatrate.html` | Datenschutz Flatrate, Externer DSB ab 290 €/Monat | Datenschutz Flatrate für KMU: Externer Datenschutzbeauftragter zur festen Monatspauschale ab 290 €. 4 Pakete, transparente Preise, kein Stundenrisiko. |
+| `/dsgvo-seminar-oesterreich.html` | DSGVO Seminar für Geschäftsführungen in Tirol und Salzburg | DSGVO Seminar für Geschäftsführungen nach DSGVO und DSG. In Kufstein und Salzburg oder inhouse in ganz Tirol und Salzburg. 3 Stunden, 350 € zzgl. MwSt. |
+| `/nis2-seminar-oesterreich.html` | NIS2 Schulung für Geschäftsführungen in Tirol und Salzburg | NIS2 Kompakt: die Pflichtschulung für Geschäftsführungen nach § 31 NISG 2026. In Kufstein und Salzburg, inhouse in ganz Tirol und Salzburg oder online. 4 Stunden, 450 € zzgl. MwSt. |
+| `/webinare/` | Webinare & Videos zu Datenschutz und NIS 2 | Aufzeichnungen der Webinare von Alexander Kroes zu Datenschutz, NIS 2 und Informationssicherheit. Praxisnah für Geschäftsführung und KMU in Österreich und Deutschland, mit Kapitelmarken. |
+| `/webinare/nis2-nachweise-geschaeftsfuehrung-oesterreich/` | Webinar: Was Geschäftsführer nach der NIS 2 Umsetzung in Österreich nachweisen müssen | Aufzeichnung des PECB Regional Webinars vom 19. November 2026: Betroffenheit, Fristen, Pflichten und Haftung der Geschäftsführung nach dem NISG 2026 und wie ein belastbarer Nachweisordner aussieht. 49 Minuten, 23 Kapitel. |
+| `/nis2-seminar-deutschland.html` | NIS2 Schulung für Geschäftsleitungen in Rosenheim und München | NIS2 Schulung für Geschäftsleitungen nach § 38 Abs. 3 BSIG. In Rosenheim und München, inhouse in Ihrem Unternehmen oder online. 4 Stunden, 450 € zzgl. MwSt. |
+| `/dsgvo-seminar-deutschland.html` | DSGVO Seminar für Geschäftsführungen in Rosenheim und München | DSGVO Seminar für Geschäftsführungen nach DSGVO und BDSG. In Rosenheim und München oder inhouse in Ihrem Unternehmen. 3 Stunden, 350 € zzgl. MwSt. |
+| `/benennungsurkunde.html` | Benennungsurkunde Datenschutzbeauftragter: Vorlage und Muster | Muster Benennungsurkunde für externe Datenschutzbeauftragte nach DSGVO Art. 37. Professionelle Vorlage, rechtssicher und sofort einsetzbar. Von Datenschutz Kroes. |
+| `/downloads.html` | Kostenlose DSGVO Vorlagen und Checklisten für KMU | Kostenlose DSGVO Vorlagen zum Download: Checklisten, Muster Datenschutzerklärungen, Risikoanalyse Vorlagen und Leitfäden für KMU und Geschäftsführungen. Sofort einsetzbar. |
+| `/fallbeispiele.html` | DSGVO Fallbeispiele: Bußgelder und Datenpannen aus der Praxis | Anonymisierte DSGVO Fallbeispiele aus der Beratungspraxis: Wie KMU Bußgelder vermieden, Datenpannen gemeistert und Behördenprüfungen bestanden haben. Lesen Sie echte Erfahrungen. |
+| `/karriere.html` | Externer Datenschutzberater werden: Offene Stellen | Als externer Datenschutzberater bei Datenschutz Kroes arbeiten: Offene Stellen, Anforderungen und Initiativbewerbung. Beratung von KMU in Tirol, Salzburg, München und Rosenheim. |
+| `/presse.html` | Presse | Pressemeldungen von Datenschutz Kroes zu Datenschutz, NIS2 und KI in Unternehmen. Alle Meldungen auf openPR. |
+| `/newsletter-leseprobe.html` | Newsflash, Leseprobe | Leseprobe des monatlichen Datenschutz Newsletters für Inhaber, Geschäftsführungen und Verantwortliche. |
+| `/datenschutz-blog/` | Datenschutz Blog, Bußgelder, Branchen, How To | Praxisnaher Datenschutz Blog: aktuelle DSGVO Bußgeldfälle, branchenspezifische Risiken und konkrete How To Anleitungen für KMU. Monatlich neue Artikel. |
+| `/datenschutz-blog/datenschutz-folgenabschaetzung-dsfa-kmu/` | Datenschutz Folgenabschätzung (DSFA): Wann Pflicht, wie vorgehen | Wann ist eine Datenschutz Folgenabschätzung nach Art. 35 DSGVO Pflicht? Welche 7 Schritte führen durch die DSFA? Praxisleitfaden für KMU in Österreich. |
+| `/datenschutz-blog/it-sicherheitskonzept-erstellen-7-schritte/` | IT Sicherheitskonzept erstellen: 7 Schritte für KMU | Ein IT Sicherheitskonzept ist für KMU kein Nice to have mehr. 7 konkrete Schritte, die Verbindung zur DSGVO und warum NIS2 das Thema für viele Betriebe zur Pflicht macht. |
+| `/datenschutz-blog/cyber-resilience-act-cra-meldepflichten-september-2026/` | CRA Meldepflichten ab 11. September 2026: Was Hersteller und Softwareanbieter wissen müssen | Seit 11. September 2026 gilt die Meldepflicht des Cyber Resilience Act, auch für Bestandsprodukte. 24 Stunden Frist, ENISA Plattform, Bezug zu DSGVO und NISG 2026. Was das für Betriebe in Österreich bedeutet. |
+| `/datenschutz-blog/ki-kennzeichnungspflicht-ai-act-august-2026/` | KI Inhalte kennzeichnen: Was Unternehmen ab 2. August 2026 wissen müssen | Ab dem 2. August 2026 gilt die Kennzeichnungspflicht für KI generierte Inhalte nach Artikel 50 EU AI Act. Vier konkrete Pflichtenkreise, Bußgelder bis 15 Mio. Euro und was Ihr Unternehmen jetzt umsetzen muss. |
+| `/datenschutz-blog/dsgvo-konforme-ki-plattformen-unternehmen/` | DSGVO konforme KI Plattformen: Welche Anbieter sind sicher? (2026) | ChatGPT, Copilot und Co. DSGVO konform nutzen: Welche KI Plattformen 2026 wirklich legal sind, welche Anbieter EU Hosting bieten und was österreichische KMU vor dem Einsatz prüfen müssen. |
+| `/datenschutz-blog/datenschutz-steuerrecht-was-zu-beachten/` | Datenschutz im Steuerrecht: Was Steuerkanzleien und Unternehmen wissen müssen | Steuerkanzleien verarbeiten täglich hochsensible Finanz- und Gesundheitsdaten. Was DSGVO, BAO und AO fordern, welche Risiken drohen und was Kanzleien sofort tun müssen. |
+| `/datenschutz-blog/pruefbereiche-datenschutzbehoerden/` | Die 10 wichtigsten Prüfbereiche der Datenschutzbehörden | Was Datenschutzbehörden bei einer Prüfung wirklich kontrollieren. Die 10 wichtigsten Prüfbereiche nach DSGVO. Mit besonderem Fokus auf Steuerkanzleien. |
+| `/datenschutz-blog/dsgvo-compliance-5-schritte-kmu/` | DSGVO Compliance in 5 Schritten: Fahrplan für KMU 2026 | Praxis Fahrplan: 5 konkrete Schritte zur DSGVO Compliance für KMU. Was im Audit zählt, welche Maßnahmen sofort umsetzbar sind und wo die häufigsten Fallstricke liegen. |
+| `/datenschutz-blog/meta-bussgeld-12-milliarden-lehren-kmu/` | Meta Bußgeld 1,2 Mrd. €: drei Lehren für KMU | Das höchste DSGVO Bußgeld der Geschichte: 1,2 Mrd. € gegen Meta. Drei konkrete Lehren für österreichische KMU, die US Cloud Dienste nutzen. |
+| `/datenschutz-blog/datenschutz-im-handwerk-7-fallstricke/` | Datenschutz im Handwerk: 7 Fallstricke vermeiden | Sieben typische DSGVO Risiken in Handwerksbetrieben, vom Excel Kundenstamm über WhatsApp Gruppen bis zu Baustellen Fotos. Mit konkreten Lösungen aus der Praxis. |
+| `/datenschutz-blog/nis2-richtlinie-was-kmu-umsetzen-muessen/` | NIS2 Richtlinie: Was österreichische KMU jetzt umsetzen müssen | NIS2 Pflichten nach NISG 2026 (gilt ab 1. Oktober 2026): Wer betroffen ist, welche Mindestanforderungen gelten, wie die 24 Stunden Meldekette funktioniert und welche Bußgelder drohen, kompakt für KMU. |
+| `/datenschutz-blog/ki-und-datenschutz-dsgvo-konform-einsetzen/` | KI und Datenschutz: ChatGPT, Copilot & Co. DSGVO konform einsetzen | Über 60 % der KMU nutzen KI ohne klare Rechtsgrundlage. Welche Risiken DSGVO Bußgelder auslösen, und wie KMU ChatGPT, Copilot & Co. in vier Schritten rechtssicher einsetzen. |
+| `/datenschutz-blog/ki-und-claude-dsgvo-konform-einsetzen/` | KI und Claude: Den Anthropic Assistant DSGVO konform einsetzen | Claude im Vergleich Free / Pro / Team / API: Welche Variante ist DSGVO tauglich? AVV, EU US Data Privacy Framework, EU Region, Audit Logs, kompakt für KMU. |
+| `/datenschutz-blog/isms-informationssicherheitsmanagement-erklaert/` | Was ist ein ISMS, und wofür braucht Ihr Unternehmen es? | Ein ISMS (Informationssicherheits Managementsystem) schützt Unternehmensdaten systematisch. Wie es aufgebaut ist, was ISO 27001 fordert und warum es für KMU unverzichtbar wird. |
+| `/datenschutz-blog/dora-verordnung-digitale-betriebsstabilitaet/` | DORA: Die EU Verordnung zur digitalen Betriebsstabilität, wer betroffen ist | DORA gilt seit 17. Januar 2025 für den gesamten EU Finanzsektor. Wer betroffen ist, welche fünf Säulen die Verordnung vorschreibt und was Finanzunternehmen jetzt konkret tun müssen. |
+| `/datenschutz-blog/lieferketten-compliance-sorgfaltspflichten/` | Lieferketten Compliance: Überblick und Pflichten für Unternehmen | LkSG, EU Lieferkettenrichtlinie CSDDD und NIS2 Lieferkette: Was Lieferketten Compliance heute bedeutet, wen es betrifft und welche Sorgfaltspflichten konkret gelten. |
+| `/datenschutz-blog/was-ist-ein-datenschutz-audit/` | Was ist ein Datenschutz Audit und was kostet er? | Was ein Datenschutz Audit wirklich ist, warum er für KMU existenziell wichtig ist und warum das kostenlose Mini Audit von Datenschutz Kroes der schnellste Weg zu echter Klarheit ist. |
+| `/datenschutz-blog/cookie-banner-brauchen-alles-ablehnen-schaltflaeche/` | Cookie Banner: Brauchen Sie eine "Alles ablehnen" Schaltfläche? | Muss Ihr Cookie Banner eine Alles ablehnen Schaltfläche haben? Was EuGH, DSB und EDSA fordern und welche Fehler Österreichs KMU am häufigsten machen. Praxisguide 2026. |
+| `/datenschutz-blog/schreiben-datenschutzbehoerde-richtig-reagieren/` | Schreiben der Datenschutzbehörde erhalten? Der Leitfaden für Österreich und Deutschland | Post von der Datenschutzbehörde: die ersten 48 Stunden, Antwortpflicht, Fristverlängerung, Akteneinsicht und der richtige Aufbau der Antwort. Mit Checkliste für Österreich und Deutschland. |
+| `/datenschutz-blog/cyberangriff-zulieferer-lieferkette-absichern/` | Cyberangriff über den Zulieferer: Pflichten und Absicherung der Lieferkette | Angriff über IT Dienstleister oder Softwarelieferant: welche Pflichten aus NIS2, DSGVO, CRA und DORA greifen, welche Meldefristen laufen und wie Sie Ihre Lieferkette absichern. Für Österreich und Deutschland. |
+| `/datenschutz-blog/datenklassifizierung-nis2-ki/` | Datenklassifizierung nach NIS2: Grundlage für sichere KI Nutzung | Vier Schutzklassen, klare Rollen, pragmatischer Umgang mit Altdaten: wie Sie Daten nach NIS2 klassifizieren und daraus verbindliche Regeln für ChatGPT, Copilot und andere KI Dienste ableiten. Für Österreich und Deutschland. |
+| `/impressum.html` | Impressum | Impressum und rechtliche Informationen von Datenschutz Kroes, Externer Datenschutzbeauftragter für KMU. |
+| `/datenschutz.html` | Datenschutzerklärung | Datenschutzerklärung von Datenschutz Kroes, Informationen zur Verarbeitung personenbezogener Daten gemäß DSGVO. |
 
 ---
 
 # 1. Startseite (index.html)
 
 **Title:** Datenschutzbeauftragter für KMU & Mittelstand
-**Meta-Description:** Externer Datenschutzbeauftragter für KMU & Mittelstand in Tirol, Salzburg, Rosenheim & München. Alexander Kroes – zertifizierter externer DSB.
+**Meta Description:** Externer Datenschutzbeauftragter für KMU & Mittelstand in Tirol, Salzburg, Rosenheim & München. Alexander Kroes, zertifizierter externer DSB.
 
 ## Navigation
 
 - Alexander Kroes (#alexander-kroes)
 - Leistungen (#leistungen)
+- Pakete und Preise (datenschutz-flatrate.html)
 - Seminare (#seminare)
+- Webinare und Videos (webinare/)
+- Karriere (karriere.html)
+- Presse (presse.html)
+- Fallbeispiele (fallbeispiele.html)
 - Kontakt (#kontakt)
 - Downloads (downloads.html)
+- Blog (datenschutz-blog/)
 - CTA: „Strategiegespräch vereinbaren"
 
 ## Hero
 
 **Eyebrow:** Datenschutzbeauftragter für KMU · Tirol · Salzburg · Rosenheim · München
 
-**Headline (H1):** Datenschutz, der Ihr Unternehmen schützt — nicht lähmt.
+**Headline (H1):** Datenschutz, der Ihr Unternehmen schützt, nicht lähmt.
 
 **Lead:** Als externer Datenschutzbeauftragter übernehme ich die rechtliche Verantwortung für Ihr Unternehmen. Zuverlässig, rechtssicher und ohne Ablenkung von Ihrem Kerngeschäft.
 
 **CTAs:** „Strategiegespräch vereinbaren" · „Angebote ansehen"
 
-**Trust-Row:**
+**Trust Row:**
 - 5+ Jahre Berufserfahrung
 - Zertifizierter DSB (BvD)
 - Persönliche Betreuung
 
-**Hero-Bild:** Alexander Kroes – Inhaber von Datenschutz Kroes
+**Hero Bild:** Alexander Kroes, Inhaber von Datenschutz Kroes
 
-## Trust-Signals
+## Trust Signals
 
 - **5+ Jahre** Erfahrung
 - **100 %** rechtssichere Prüfungen
 - **∅ 48 h** Reaktionszeit bei Anfragen
 - **0** Datenschutzvorfälle bei aktiven Mandanten
 
-## Problem-Section: „Ohne Datenschutz: Ein unternehmerisches Risiko, welches Existenzen kosten kann."
+## Problem Section: „Ohne Datenschutz: Ein unternehmerisches Risiko, welches Existenzen kosten kann."
 
-**Lead:** Die Datenschutz-Grundverordnung (DSGVO) gilt seit 2018, doch viele Unternehmen unterschätzen bei steigenden Anforderungen durch verschärfte Datenschutzgesetze die rechtlichen und persönlichen Konsequenzen für Geschäftsführungen. Durch die vermehrte Anwendung von KI-Systemen werden die Anforderungen durch den EU-AI-Act wesentlich strenger reguliert.
+**Lead:** Die Datenschutz Grundverordnung (DSGVO) gilt seit 2018, doch viele Unternehmen unterschätzen bei steigenden Anforderungen durch verschärfte Datenschutzgesetze die rechtlichen und persönlichen Konsequenzen für Geschäftsführungen. Durch die vermehrte Anwendung von KI Systemen werden die Anforderungen durch den EU AI Act wesentlich strenger reguliert.
 
 ### Risiken (3 Cards)
 
-1. **Bußgelder — Bis zu 20 Mio. €**
-   Oder 4 % des weltweiten Jahresumsatzes — je nachdem, was höher ist. Die Aufsichtsbehörden prüfen aktiv.
+1. **Bußgelder, bis zu 20 Mio. €**
+   Oder 4 % des weltweiten Jahresumsatzes, je nachdem, was höher ist. Die Aufsichtsbehörden prüfen aktiv.
 
-2. **Reputationsschaden — Vertrauensverlust**
+2. **Reputationsschaden, Vertrauensverlust**
    Ein einziger Datenschutzvorfall kann das Vertrauen von Kunden und Partnern nachhaltig und dauerhaft beschädigen.
 
-3. **Haftung — Persönliche Haftung**
-   Als Geschäftsführer haften Sie persönlich für Versäumnisse im Datenschutz — unabhängig von der Unternehmensform.
+3. **Haftung, persönliche Haftung**
+   Bei schuldhafter Verletzung eigener Organisations und Überwachungspflichten können Geschäftsführer persönlich haften, unabhängig von der Unternehmensform.
 
 **Hinweis:** Ein Datenschutzbeauftragter (DSB) ist nach Art. 37 DSGVO zwingend zu benennen, wenn die Kerntätigkeit des Unternehmens in der umfangreichen Verarbeitung sensibler Daten oder in der umfangreichen, regelmäßigen und systematischen Überwachung von Personen besteht, etwa durch Videoüberwachung oder Tracking. In Deutschland gilt zusätzlich § 38 BDSG: Dort besteht die Pflicht bereits, wenn in der Regel mindestens 20 Personen ständig mit der automatisierten Verarbeitung personenbezogener Daten beschäftigt sind, zum Beispiel an PC oder Smartphone.
 
@@ -96,7 +139,7 @@
 
 **Headline:** Vollständiger Schutz für Ihr Unternehmen.
 
-**Intro:** Vom Strategiegespräch bis zur laufenden Betreuung begleitet Sie Ihr persönlicher Ansprechpartner – alles aus einer Hand, ohne unnötige Schnittstellen. Individuell, erreichbar und lösungsorientiert statt anonymer Standardservice.
+**Intro:** Vom Strategiegespräch bis zur laufenden Betreuung begleitet Sie Ihr persönlicher Ansprechpartner, alles aus einer Hand, ohne unnötige Schnittstellen. Individuell, erreichbar und lösungsorientiert statt anonymer Standardservice.
 
 ### 1. Externer Datenschutzbeauftragter (Kernleistung)
 Ich übernehme offiziell die Funktion des Datenschutzbeauftragten (DSB) für Ihr Unternehmen und das mit allen gesetzlichen Pflichten, dokumentiert und rechtssicher. Sie sind entlastet und konzentrieren sich auf Ihr Kerngeschäft.
@@ -106,64 +149,64 @@ Ich übernehme offiziell die Funktion des Datenschutzbeauftragten (DSB) für Ihr
 Strukturierte Bestandsaufnahme aller datenschutzrelevanten Prozesse in Ihrem Unternehmen mit priorisierten Handlungsempfehlungen und einem klaren Maßnahmenplan.
 *Tags:* Schwachstellenanalyse, Maßnahmenplan
 
-### 3. Datenschutz-Schulungen für Mitarbeiter
-Praxisnahe Schulungen für Ihre Mitarbeiter in Präsenz oder als Online-Format. Zugeschnitten auf Ihre Branche, Ihre Unternehmensstruktur und Ihre aktuellen Herausforderungen.
+### 3. Datenschutz Schulungen für Mitarbeiter
+Praxisnahe Schulungen für Ihre Mitarbeiter in Präsenz oder als Online Format. Zugeschnitten auf Ihre Branche, Ihre Unternehmensstruktur und Ihre aktuellen Herausforderungen.
 *Tags:* Präsenz oder Online, Branchenspezifisch
 
 ### 4. Verarbeitungsverzeichnis & Dokumentation
-Erstellung und Pflege aller gesetzlich vorgeschriebenen Dokumente — Verarbeitungsverzeichnis, Datenschutzrichtlinien, Einwilligungserklärungen und mehr.
+Erstellung und Pflege aller gesetzlich vorgeschriebenen Dokumente, Verarbeitungsverzeichnis, Datenschutzrichtlinien, Einwilligungserklärungen und mehr.
 *Tags:* Rechtssichere Vorlagen, DSGVO Art. 30
 
-### 5. Datenschutz-Folgenabschätzung (DSFA)
+### 5. Datenschutz Folgenabschätzung (DSFA)
 Systematische Analyse und Bewertung datenschutzrelevanter Risiken bei der Einführung neuer Systeme, Prozesse oder Technologien in Ihrem Unternehmen.
 *Tags:* DSGVO Art. 35, Risikobewertung
 
 ### 6. Incident Response & Behördenmeldung
-Einleitung der gesetzlich vorgeschriebenen Reaktionsfrist auf Datenschutzvorfälle, die gesetzlich vorgeschriebene Meldung binnen 72 Stunden und Betreuung durch den gesamten Melde-Prozess.
+Einleitung der gesetzlich vorgeschriebenen Reaktionsfrist auf Datenschutzvorfälle, die gesetzlich vorgeschriebene Meldung binnen 72 Stunden und Betreuung durch den gesamten Melde Prozess.
 *Tags:* Behördenkommunikation, Krisenmanagement
 
 ## Alexander Kroes / Why Datenschutz Kroes (#alexander-kroes)
 
 **Headline:** Kein Jurist. Kein Konzern. Ein Ansprechpartner.
 
-**Text:** Datenschutz Kroes ist kein anonymes Datenschutz-Portal und keine Kanzlei. Als zertifizierter externer Datenschutzbeauftragter bin ich persönlich für Sie da, mit direktem Draht und klaren Antworten, die Sie auch als Nicht-Jurist verstehen werden. Versprochen.
+**Text:** Datenschutz Kroes ist kein anonymes Datenschutz Portal und keine Kanzlei. Als zertifizierter externer Datenschutzbeauftragter bin ich persönlich für Sie da, mit direktem Draht und klaren Antworten, die Sie auch als Nicht Jurist verstehen werden. Versprochen.
 
 ### 4 Differenzierungsmerkmale
 
-- **Persönlich erreichbar** — Kein Ticketsystem. Kein Callcenter. Sie sprechen direkt mit mir — per Telefon, E-Mail oder vor Ort.
-- **Branchenkenntnis** — Erfahrung in Industrie, Handel, Dienstleistung und Gesundheitswesen — Beratung, die Ihre Branche kennt.
-- **Feste Preise** — Transparente Monatspauschalen ohne versteckte Kosten. Sie wissen immer, was Sie zahlen — und wofür.
-- **Sofort einsatzbereit** — Von der Unterzeichnung bis zur offiziellen Bestellungsmeldung: in der Regel unter 5 Werktagen.
+- **Persönlich erreichbar**, Kein Ticketsystem. Kein Callcenter. Sie sprechen direkt mit mir, per Telefon, E-Mail oder vor Ort.
+- **Branchenkenntnis**, Erfahrung in Industrie, Handel, Dienstleistung und Gesundheitswesen, Beratung, die Ihre Branche kennt.
+- **Feste Preise**, Transparente Monatspauschalen ohne versteckte Kosten. Sie wissen immer, was Sie zahlen, und wofür.
+- **Sofort einsatzbereit**, Von der Unterzeichnung bis zur offiziellen Bestellungsmeldung: in der Regel unter 5 Werktagen.
 
-## Prozess (#prozess) — In 4 Schritten zu rechtssicherem Datenschutz
+## Prozess (#prozess), In 4 Schritten zu rechtssicherem Datenschutz
 
-1. **Strategiegespräch** — Wir analysieren Ihre aktuelle Situation, klären offene Fragen und besprechen, welche Maßnahmen für Ihr Unternehmen sinnvoll sind.
-2. **Erstanalyse** — Strukturierte Bestandsaufnahme aller datenschutzrelevanten Prozesse — mit priorisierten Handlungsempfehlungen für Entscheider.
-3. **Umsetzung** — Gemeinsame Implementierung aller notwendigen Maßnahmen und Erstellung der gesetzlich vorgeschriebenen Dokumente.
-4. **Laufende Betreuung** — Als offiziell bestellter DSB stehe ich Ihnen dauerhaft zur Verfügung — für Anfragen, Vorfälle, Änderungen und Behördenkontakte.
+1. **Strategiegespräch**, Wir analysieren Ihre aktuelle Situation, klären offene Fragen und besprechen, welche Maßnahmen für Ihr Unternehmen sinnvoll sind.
+2. **Erstanalyse**, Strukturierte Bestandsaufnahme aller datenschutzrelevanten Prozesse, mit priorisierten Handlungsempfehlungen für Entscheider.
+3. **Umsetzung**, Gemeinsame Implementierung aller notwendigen Maßnahmen und Erstellung der gesetzlich vorgeschriebenen Dokumente.
+4. **Laufende Betreuung**, Als offiziell bestellter DSB stehe ich Ihnen dauerhaft zur Verfügung, für Anfragen, Vorfälle, Änderungen und Behördenkontakte.
 
 ## Testimonials
 
-> ★★★★★ „Dank Datenschutz Kroes haben wir in drei Monaten alle offenen Punkte abgearbeitet. Ich schlafe jetzt deutlich ruhiger — und das ist keine Übertreibung."
-> — Thomas Bergmann, Geschäftsführer
+> ★★★★★ „Dank Datenschutz Kroes haben wir in drei Monaten alle offenen Punkte abgearbeitet. Ich schlafe jetzt deutlich ruhiger, und das ist keine Übertreibung."
+>, Thomas Bergmann, Geschäftsführer
 
 > ★★★★★ „Endlich jemand, der Datenschutz in einer Sprache erklärt, die auch ich als Kauffrau verstehe. Keine Juristensprache, direkte Antworten."
-> — Sandra Köhler, Inhaberin
+>, Sandra Köhler, Inhaberin
 
-> ★★★★★ „Die feste Monatspauschale war für mich der entscheidende Faktor. Kalkulierbar, transparent — und der Service hält, was er verspricht."
-> — Michael Förster, Praxisinhaber
+> ★★★★★ „Die feste Monatspauschale war für mich der entscheidende Faktor. Kalkulierbar, transparent, und der Service hält, was er verspricht."
+>, Michael Förster, Praxisinhaber
 
 ## Seminare (#seminare)
 
-**Headline:** Datenschutz-Seminare für Unternehmen
-**Lead:** Alles Wichtige zu NIS2, DSGVO und Datenschutz – praxisnah für Unternehmen mit Verantwortung gestaltet.
+**Headline:** Datenschutz Seminare für Unternehmen
+**Lead:** Alles Wichtige zu NIS2, DSGVO und Datenschutz, praxisnah für Unternehmen mit Verantwortung gestaltet.
 
 - **NIS2 Schulung für Geschäftsführungen, Österreich** (Pflichtschulung nach § 31 NISG 2026, in Tirol, Salzburg und online) → siehe `/nis2-seminar-oesterreich.html`
 - **NIS2 Schulung für Geschäftsleitungen, Deutschland** (Pflichtschulung nach § 38 Abs. 3 BSIG, in Rosenheim, München und online) → siehe `/nis2-seminar-deutschland.html`
 - **DSGVO Seminar für Geschäftsführungen, Österreich** (DSGVO und DSG, in Kufstein, Salzburg und inhouse) → siehe `/dsgvo-seminar-oesterreich.html`
 - **DSGVO Seminar für Geschäftsführungen, Deutschland** (DSGVO und BDSG, in Rosenheim, München und inhouse) → siehe `/dsgvo-seminar-deutschland.html`
 
-Alle Seminare werden auch als **Inhouse-Schulung** direkt im Unternehmen des Kunden angeboten.
+Alle Seminare werden auch als **Inhouse Schulung** direkt im Unternehmen des Kunden angeboten.
 
 ## FAQ (#faq)
 
@@ -198,15 +241,15 @@ A: Ja. Mitarbeiterschulungen sind ein zentraler Bestandteil eines wirksamen Date
 **CTA:** Strategiegespräch vereinbaren (mailto:info@datenschutz-kroes.at)
 **Micro:** Kein Risiko · Keine Verpflichtung · Antwort innerhalb von 24 Stunden
 
-## Newsletter (#newsletter) — Newsflash
+## Newsletter (#newsletter), Newsflash
 
-**Headline:** Datenschutz-Praxis-Wissen, direkt in Ihr Postfach.
+**Headline:** Datenschutz Praxis Wissen, direkt in Ihr Postfach.
 **Zielgruppe:** Inhaber, Geschäftsführungen und Verantwortliche
 **Inhalt:** Monatlich aktuelle News im Datenschutzrecht, praxisnahe Tipps und Hinweise auf neue Bußgeldentscheidungen. Kompakt und ohne Juristendeutsch.
-**Versand:** Brevo (Sendinblue SAS, Paris, Server in der EU) über einen Cloudflare Worker als Proxy, Double-Opt-In
+**Versand:** Brevo (Sendinblue SAS, Paris, Server in der EU) über einen Cloudflare Worker als Proxy, Double Opt In
 **Felder:** Vorname & Name (Pflicht), E-Mail (Pflicht), Unternehmen (optional), Einwilligung (Pflicht)
 
-## Rückruf-Modal
+## Rückruf Modal
 
 **Felder:** Name (Pflicht), Unternehmen (Pflicht), Telefonnummer (Pflicht)
 **Versand:** Formspree (Formspree, Inc., USA, AVV und Standardvertragsklauseln) an info@datenschutz-kroes.at
@@ -214,142 +257,142 @@ A: Ja. Mitarbeiterschulungen sind ein zentraler Bestandteil eines wirksamen Date
 
 ---
 
-# 2. Datenschutz-Flatrate (datenschutz-flatrate.html)
+# 2. Datenschutz Flatrate (datenschutz-flatrate.html)
 
-**Title:** Datenschutz-Flatrate – Externer DSB ab 290 €/Monat | Datenschutz Kroes
-**Meta-Description:** Datenschutz-Flatrate für KMU: Externer Datenschutzbeauftragter zur festen Monatspauschale ab 290 €. 4 Pakete, transparente Preise, kein Stundenrisiko.
+**Title:** Datenschutz Flatrate, Externer DSB ab 290 €/Monat | Datenschutz Kroes
+**Meta Description:** Datenschutz Flatrate für KMU: Externer Datenschutzbeauftragter zur festen Monatspauschale ab 290 €. 4 Pakete, transparente Preise, kein Stundenrisiko.
 **Keywords:** Datenschutz Flatrate, DSB Pauschale, Datenschutzbeauftragter Kosten, Datenschutzbeauftragter Pauschale, externer Datenschutzbeauftragter monatlich, DSGVO Beratung Abo
 
 ## Hero
 
-**Eyebrow:** Pakete & Preise · DSB-Flatrate
+**Eyebrow:** Pakete & Preise · DSB Flatrate
 **H1:** Datenschutz zur festen Monatspauschale.
-**Lead:** Externer Datenschutzbeauftragter im planbaren Retainer-Modell — feste Pakete, transparente Preise, kein Stundenrisiko. Compliance-Kosten, die kalkulierbar sind. Vier Pakete, abgestimmt auf Ihre Mitarbeiterzahl.
+**Lead:** Externer Datenschutzbeauftragter im planbaren Retainer Modell, feste Pakete, transparente Preise, kein Stundenrisiko. Compliance Kosten, die kalkulierbar sind. Vier Pakete, abgestimmt auf Ihre Mitarbeiterzahl.
 **CTAs:** „Pakete vergleichen" · „Strategiegespräch"
 
-**Trust-Row:** Feste Monatspauschale · Persönlicher Ansprechpartner · DSB nach Art. 37 DSGVO
+**Trust Row:** Feste Monatspauschale · Persönlicher Ansprechpartner · DSB nach Art. 37 DSGVO
 
-**Hero-Pricing-Card (Übersicht):**
-- Paket S · bis 20 Mitarbeiter — 290 €/Mon.
-- Paket M · bis 50 Mitarbeiter — 590 €/Mon.
-- Paket L · bis 100 Mitarbeiter — 990 €/Mon.
-- Paket XL · über 100 Mitarbeiter — ab 1.500 €/Mon.
+**Hero Pricing Card (Übersicht):**
+- Paket S · bis 20 Mitarbeiter, 290 €/Mon.
+- Paket M · bis 50 Mitarbeiter, 590 €/Mon.
+- Paket L · bis 100 Mitarbeiter, 990 €/Mon.
+- Paket XL · über 100 Mitarbeiter, ab 1.500 €/Mon.
 
 **Hinweis:** Alle Preise netto pro Monat zzgl. gesetzlicher MwSt. Konditionen und Laufzeit besprechen wir im persönlichen Strategiegespräch.
 
-## Vorteile — Vier Gründe für die Pauschale
+## Vorteile, Vier Gründe für die Pauschale
 
-**Lead:** Statt unkalkulierbarer Stundenabrechnung bekommen Sie ein festes Leistungspaket zu einer festen monatlichen Pauschale. Sie wissen jederzeit, was Sie zahlen — und was Sie dafür erhalten.
+**Lead:** Statt unkalkulierbarer Stundenabrechnung bekommen Sie ein festes Leistungspaket zu einer festen monatlichen Pauschale. Sie wissen jederzeit, was Sie zahlen, und was Sie dafür erhalten.
 
-1. **Planbare Compliance-Kosten** — Feste Monatspauschale ohne versteckte Stundenabrechnung. Ihr Datenschutz-Budget steht für 24 Monate fix.
-2. **DSB-Pflicht erfüllt** — Erfüllung Ihrer Bestellpflicht nach Art. 37 DSGVO. Offizielle Bestellung als externer DSB inklusive Bestellurkunde.
-3. **Reduziertes Bußgeldrisiko** — Mit dokumentierter Compliance senken Sie das Risiko von Bußgeldern bis zu 4 % des Konzernumsatzes deutlich.
-4. **Persönlicher Ansprechpartner** — Kein Ticketsystem. Sie sprechen direkt mit Alexander Kroes — per Telefon, E-Mail oder vor Ort.
+1. **Planbare Compliance Kosten**, Feste Monatspauschale ohne versteckte Stundenabrechnung. Ihr Datenschutz Budget steht für 24 Monate fix.
+2. **DSB Pflicht erfüllt**, Erfüllung Ihrer Bestellpflicht nach Art. 37 DSGVO. Offizielle Bestellung als externer DSB inklusive Bestellurkunde.
+3. **Reduziertes Bußgeldrisiko**, Mit dokumentierter Compliance senken Sie das Risiko von Bußgeldern bis zu 4 % des Konzernumsatzes deutlich.
+4. **Persönlicher Ansprechpartner**, Kein Ticketsystem. Sie sprechen direkt mit Alexander Kroes, per Telefon, E-Mail oder vor Ort.
 
-## Pakete — Vier Tarife im Detail
+## Pakete, Vier Tarife im Detail
 
-**Lead:** Alle Pakete enthalten die Bestellung als externer Datenschutzbeauftragter, definierte Beratungszeit und Standard-Vorlagen. Mit der Größe Ihres Unternehmens wachsen die enthaltenen Leistungen mit.
+**Lead:** Alle Pakete enthalten die Bestellung als externer Datenschutzbeauftragter, definierte Beratungszeit und Standard Vorlagen. Mit der Größe Ihres Unternehmens wachsen die enthaltenen Leistungen mit.
 
-### Paket S — Starter (bis 20 Mitarbeiter)
+### Paket S, Starter (bis 20 Mitarbeiter)
 **Preis:** 290 € netto pro Monat · zzgl. MwSt.
 **Enthält:**
 - Bestellung als externer DSB
 - Verarbeitungsverzeichnis (Basis)
-- AVV-Prüfung 5 / Jahr
+- AVV Prüfung 5 / Jahr
 - E-Mail-Support
 - 4 h Beratung pro Quartal
 
-### Paket M — Mittelstand (bis 50 Mitarbeiter) — *Beliebteste Wahl*
+### Paket M, Mittelstand (bis 50 Mitarbeiter), *Beliebteste Wahl*
 **Preis:** 590 € netto pro Monat · zzgl. MwSt.
 **Alles aus S, plus:**
-- 1 Mitarbeiter-Schulung pro Jahr
-- AVV-Prüfung 15 / Jahr
-- Quartals-Call mit DSB
+- 1 Mitarbeiter Schulung pro Jahr
+- AVV Prüfung 15 / Jahr
+- Quartals Call mit DSB
 - 8 h Beratung pro Quartal
 - DSFA Light
 
-### Paket L — Large (bis 100 Mitarbeiter)
+### Paket L, Large (bis 100 Mitarbeiter)
 **Preis:** 990 € netto pro Monat · zzgl. MwSt.
 **Alles aus M, plus:**
-- 2 Vor-Ort-Termine pro Jahr
-- 2 Mitarbeiter-Schulungen pro Jahr
-- AVV-Prüfung unlimitiert
+- 2 Vor Ort Termine pro Jahr
+- 2 Mitarbeiter Schulungen pro Jahr
+- AVV Prüfung unlimitiert
 - Vorfallsmanagement 24 h
 - 12 h Beratung pro Quartal
 - DSFA komplett
 
-### Paket XL — Enterprise (über 100 Mitarbeiter)
+### Paket XL, Enterprise (über 100 Mitarbeiter)
 **Preis:** ab 1.500 € netto pro Monat · individuell
 **Individuell, plus:**
 - Alles aus Paket L
 - ISO 27001 Vorbereitung
-- Konzern-Themen & Tochtergesellschaften
+- Konzern Themen & Tochtergesellschaften
 - Internationale Datentransfers
 - Maßgeschneidertes Stundenkontingent
 
-**Hinweis zur Beschäftigtenzahl:** Maßgeblich ist die Gesamtzahl der Beschäftigten i. S. d. § 38 BDSG — also Voll- und Teilzeit, geringfügig Beschäftigte, Auszubildende, Praktikanten, Werkstudenten sowie die Geschäftsführung. Die genaue Einordnung legen wir gemeinsam im Strategiegespräch fest.
+**Hinweis zur Beschäftigtenzahl:** Maßgeblich ist die Gesamtzahl der Beschäftigten i. S. d. § 38 BDSG, also Voll- und Teilzeit, geringfügig Beschäftigte, Auszubildende, Praktikanten, Werkstudenten sowie die Geschäftsführung. Die genaue Einordnung legen wir gemeinsam im Strategiegespräch fest.
 
-## Einmalige Setup-Gebühr
+## Einmalige Setup Gebühr
 
-Im ersten Monat fällt einmalig eine Setup-Gebühr für das Initial-Audit, den Aufbau des Verarbeitungsverzeichnisses und die offizielle Bestellungsmeldung an.
+Im ersten Monat fällt einmalig eine Setup Gebühr für das Initial Audit, den Aufbau des Verarbeitungsverzeichnisses und die offizielle Bestellungsmeldung an.
 
-| Paket | Setup-Gebühr |
+| Paket | Setup Gebühr |
 |---|---|
 | S | 990 € |
 | M | 1.490 € |
 | L | 2.490 € |
 | XL | individuell |
 
-## Leistungsumfang — Was enthalten ist und was nicht
+## Leistungsumfang, Was enthalten ist und was nicht
 
 ### Im Paket enthalten (Standardleistungen)
 - Erfüllung aller Aufgaben nach Art. 39 DSGVO
 - Ansprechpartner für Aufsichtsbehörde und Betroffene
 - Definiertes Stundenkontingent für laufende Beratung
-- Standard-Vorlagen: VVT, AVV, TOM, Datenschutzerklärung
+- Standard Vorlagen: VVT, AVV, TOM, Datenschutzerklärung
 - Offizielle Bestellung als externer DSB inklusive Urkunde
 - Persönlicher Ansprechpartner per E-Mail und Telefon
 
-### Nicht enthalten — separat abgerechnet
+### Nicht enthalten, separat abgerechnet
 - Rechtsanwaltsleistungen und Vertretung vor Behörden
-- IT-Implementierung, Software-Auswahl und -Konfiguration
+- IT Implementierung, Software Auswahl und -Konfiguration
 - Datenpannenmanagement bei Großvorfällen über 8 Stunden
 - Übersetzungen und Audits bei Subunternehmern
-- M&A-Datenschutz und Due-Diligence-Prüfungen
+- M&A Datenschutz und Due Diligence Prüfungen
 - Reisen über 50 km Anfahrt
 
-## Onboarding — In 4 Wochen voll einsatzbereit
+## Onboarding, In 4 Wochen voll einsatzbereit
 
-1. **Woche 1 — Kick-off:** Vertragsunterzeichnung, Bestellung als DSB, Stakeholder-Mapping und Aufnahme Ihrer Datenlandschaft per Fragebogen.
-2. **Woche 2 — Initial-Audit:** GAP-Analyse zum aktuellen DSGVO-Stand, Sichtung Bestandsdokumente und Übersicht über Ihre IT-Infrastruktur.
-3. **Woche 3 — Aufbau:** Erstellung oder Aktualisierung Ihres Verarbeitungsverzeichnisses, AVV-Status pro Dienstleister, TOM-Dokumentation.
-4. **Woche 4 — Übergabe:** Kick-off-Meeting mit Ihrem Team, Schulung der Schlüsselpersonen, Übergabe Doku-Paket, Eintrag bei der Aufsichtsbehörde.
+1. **Woche 1, Kick off:** Vertragsunterzeichnung, Bestellung als DSB, Stakeholder Mapping und Aufnahme Ihrer Datenlandschaft per Fragebogen.
+2. **Woche 2, Initial Audit:** GAP Analyse zum aktuellen DSGVO Stand, Sichtung Bestandsdokumente und Übersicht über Ihre IT Infrastruktur.
+3. **Woche 3, Aufbau:** Erstellung oder Aktualisierung Ihres Verarbeitungsverzeichnisses, AVV Status pro Dienstleister, TOM Dokumentation.
+4. **Woche 4, Übergabe:** Kick off Meeting mit Ihrem Team, Schulung der Schlüsselpersonen, Übergabe Doku Paket, Eintrag bei der Aufsichtsbehörde.
 
-## FAQ — Was Sie zur Flatrate wissen sollten
+## FAQ, Was Sie zur Flatrate wissen sollten
 
 **Q: Welches Paket passt zu meinem Unternehmen?**
-A: Maßgeblich ist die Mitarbeiterzahl: bis 20 → Paket S, bis 50 → Paket M, bis 100 → Paket L, über 100 → Paket XL. Bei besonderem Datenschutzbedarf (Gesundheit, Finanz, IT, E-Commerce, HR) kann auch bei kleinerer Mitarbeiterzahl ein größeres Paket sinnvoll sein. Im Strategiegespräch klären wir, welches Paket für Ihre Situation passt.
+A: Maßgeblich ist die Mitarbeiterzahl: bis 20 → Paket S, bis 50 → Paket M, bis 100 → Paket L, über 100 → Paket XL. Bei besonderem Datenschutzbedarf (Gesundheit, Finanz, IT, E Commerce, HR) kann auch bei kleinerer Mitarbeiterzahl ein größeres Paket sinnvoll sein. Im Strategiegespräch klären wir, welches Paket für Ihre Situation passt.
 
 **Q: Was passiert, wenn das Stundenkontingent aufgebraucht ist?**
-A: Sie werden frühzeitig informiert, sobald sich der Verbrauch dem Limit nähert. Mehraufwand wird transparent nach klaren Spielregeln abgerechnet — die genauen Konditionen erhalten Sie im Mustervertrag, den wir im Strategiegespräch gemeinsam durchgehen.
+A: Sie werden frühzeitig informiert, sobald sich der Verbrauch dem Limit nähert. Mehraufwand wird transparent nach klaren Spielregeln abgerechnet, die genauen Konditionen erhalten Sie im Mustervertrag, den wir im Strategiegespräch gemeinsam durchgehen.
 
-**Q: Was ist die Setup-Gebühr und warum fällt sie an?**
-A: Im ersten Monat fällt eine einmalige Setup-Gebühr für das Initial-Audit, den Aufbau Ihres Verarbeitungsverzeichnisses und die offizielle Bestellungsmeldung an. Diese Aufwände sind nicht Teil der laufenden Pauschale — sie schaffen die Grundlage, auf der die monatliche Betreuung aufbaut. Höhe je Paket: 990 € (S), 1.490 € (M), 2.490 € (L), individuell (XL).
+**Q: Was ist die Setup Gebühr und warum fällt sie an?**
+A: Im ersten Monat fällt eine einmalige Setup Gebühr für das Initial Audit, den Aufbau Ihres Verarbeitungsverzeichnisses und die offizielle Bestellungsmeldung an. Diese Aufwände sind nicht Teil der laufenden Pauschale, sie schaffen die Grundlage, auf der die monatliche Betreuung aufbaut. Höhe je Paket: 990 € (S), 1.490 € (M), 2.490 € (L), individuell (XL).
 
 **Q: Was passiert bei einem Datenschutzvorfall?**
-A: Im Paket L und XL ist Vorfallsmanagement innerhalb von 24 Stunden Reaktionszeit enthalten — inklusive Behördenmeldung binnen 72 Stunden. In Paket S und M wird Vorfallsmanagement im Rahmen Ihres Stundenkontingents bearbeitet; bei Großvorfällen über 8 Stunden Aufwand wird der zusätzliche Aufwand separat abgerechnet.
+A: Im Paket L und XL ist Vorfallsmanagement innerhalb von 24 Stunden Reaktionszeit enthalten, inklusive Behördenmeldung binnen 72 Stunden. In Paket S und M wird Vorfallsmanagement im Rahmen Ihres Stundenkontingents bearbeitet; bei Großvorfällen über 8 Stunden Aufwand wird der zusätzliche Aufwand separat abgerechnet.
 
 **Q: Sind die Preise verhandelbar?**
-A: Die Pakete S, M und L sind festpreis. Was für ein passendes Paket spricht, ist nicht der Preis, sondern der Leistungsumfang — wir empfehlen das Paket, das wirklich zu Ihrem Bedarf passt. Paket XL (über 100 Mitarbeiter) ist immer individuell kalkuliert: hier hängen Preis und Leistung von Ihrer Konzernstruktur, internationalen Datentransfers und gewünschten Zusatzthemen ab.
+A: Die Pakete S, M und L sind festpreis. Was für ein passendes Paket spricht, ist nicht der Preis, sondern der Leistungsumfang, wir empfehlen das Paket, das wirklich zu Ihrem Bedarf passt. Paket XL (über 100 Mitarbeiter) ist immer individuell kalkuliert: hier hängen Preis und Leistung von Ihrer Konzernstruktur, internationalen Datentransfers und gewünschten Zusatzthemen ab.
 
 **Q: Wie schnell startet die Betreuung?**
-A: Nach dem Strategiegespräch und der Vertragsunterzeichnung beginnt die Betreuung sofort. Der strukturierte 4-Wochen-Onboarding-Prozess führt Sie von Kick-off bis zur offiziellen Behördenmeldung. Sie sind in der Regel innerhalb von 5 Werktagen offiziell als bestellt gemeldet.
+A: Nach dem Strategiegespräch und der Vertragsunterzeichnung beginnt die Betreuung sofort. Der strukturierte 4 Wochen Onboarding Prozess führt Sie von Kick off bis zur offiziellen Behördenmeldung. Sie sind in der Regel innerhalb von 5 Werktagen offiziell als bestellt gemeldet.
 
 ## Final CTA
 
 **Eyebrow:** Bereit für planbaren Datenschutz
 **Headline:** Welches Paket passt zu Ihrem Unternehmen?
-**Text:** Vereinbaren Sie ein unverbindliches Strategiegespräch. In 30 Minuten klären wir gemeinsam, welches Paket zu Ihrer Mitarbeiterzahl, Branche und Datenschutz-Ausgangslage passt — und wann Sie starten können.
+**Text:** Vereinbaren Sie ein unverbindliches Strategiegespräch. In 30 Minuten klären wir gemeinsam, welches Paket zu Ihrer Mitarbeiterzahl, Branche und Datenschutz Ausgangslage passt, und wann Sie starten können.
 **CTA:** Strategiegespräch vereinbaren (mailto:info@datenschutz-kroes.at)
 **Micro:** Kein Risiko · Keine Verpflichtung · Antwort innerhalb von 24 Stunden
 
@@ -358,7 +401,7 @@ A: Nach dem Strategiegespräch und der Vertragsunterzeichnung beginnt die Betreu
 # 3. NIS2 Kompakt Seminar (nis2-seminar-oesterreich.html)
 
 **Title:** NIS2 Schulung für Geschäftsführungen in Tirol und Salzburg
-**Meta-Description:** NIS2 Kompakt: die Pflichtschulung für Geschäftsführungen nach § 31 NISG 2026. In Kufstein und Salzburg, inhouse in ganz Tirol und Salzburg oder online. 4 Stunden, 450 € zzgl. MwSt.
+**Meta Description:** NIS2 Kompakt: die Pflichtschulung für Geschäftsführungen nach § 31 NISG 2026. In Kufstein und Salzburg, inhouse in ganz Tirol und Salzburg oder online. 4 Stunden, 450 € zzgl. MwSt.
 
 ## Hero
 
@@ -378,7 +421,7 @@ A: Nach dem Strategiegespräch und der Vertragsunterzeichnung beginnt die Betreu
 ## Eckdaten
 
 - **Dauer:** 4 Stunden
-- **Teilnehmer:** min. 2 – max. 8
+- **Teilnehmer:** min. 2, max. 8
 - **Uhrzeit:** 09:00 bis 13:00 Uhr
 - **Format:** Online / Präsenz / Inhouse
 - **Preis:** 450,00 € zzgl. MwSt. pro Teilnehmer / Buchung
@@ -472,16 +515,16 @@ Ihr Unternehmen sitzt in Deutschland? Siehe `/nis2-seminar-deutschland.html` (NI
 
 21.05. · 18.06. · 23.07. · 20.08. · 24.09. · 15.10. · 19.11. · 15.12. · oder individueller Termin
 
-## Anfrage-Formular
+## Anfrage Formular
 
-Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilnehmer (2–8), Seminar-Ort (Online / Inhouse / Kufstein, Tirol / Salzburg), Seminartermin, Anforderungen & Ziele, Einwilligung.
+Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilnehmer (2 bis 8), Seminar Ort (Online / Inhouse / Kufstein, Tirol / Salzburg), Seminartermin, Anforderungen & Ziele, Einwilligung.
 
 ---
 
 # 3b. NIS2 Schulung Deutschland (nis2-seminar-deutschland.html)
 
 **Title:** NIS2 Schulung für Geschäftsleitungen in Rosenheim und München
-**Meta-Description:** NIS2 Schulung für Geschäftsleitungen nach § 38 Abs. 3 BSIG. In Rosenheim und München, inhouse in Ihrem Unternehmen oder online. 4 Stunden, 450 € zzgl. MwSt.
+**Meta Description:** NIS2 Schulung für Geschäftsleitungen nach § 38 Abs. 3 BSIG. In Rosenheim und München, inhouse in Ihrem Unternehmen oder online. 4 Stunden, 450 € zzgl. MwSt.
 
 ## Hero
 
@@ -494,7 +537,7 @@ Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilneh
 ## Eckdaten
 
 - **Dauer:** 4 Stunden
-- **Teilnehmer:** min. 2 – max. 8
+- **Teilnehmer:** min. 2, max. 8
 - **Uhrzeit:** 09:00 bis 13:00 Uhr
 - **Format:** Online / Präsenz / Inhouse
 - **Preis:** 450,00 € zzgl. MwSt. pro Teilnehmer / Buchung
@@ -582,29 +625,29 @@ A: Ja, aus ganz Deutschland. Sie brauchen einen aktuellen Browser, Mikrofon und 
 
 Ihr Unternehmen sitzt in Österreich? Siehe `/nis2-seminar-oesterreich.html` (NIS2 Schulung für Geschäftsführungen nach § 31 NISG 2026).
 
-## Anfrage-Formular
+## Anfrage Formular
 
-Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilnehmer (2–8), Seminar-Ort (Online / Inhouse / Rosenheim / München), Seminartermin, Anforderungen & Ziele, Einwilligung.
+Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilnehmer (2 bis 8), Seminar Ort (Online / Inhouse / Rosenheim / München), Seminartermin, Anforderungen & Ziele, Einwilligung.
 
 ---
 
 # 4. DSGVO Seminar Österreich (dsgvo-seminar-oesterreich.html)
 
 **Title:** DSGVO Seminar für Geschäftsführungen in Tirol und Salzburg
-**Meta-Description:** DSGVO Seminar für Geschäftsführungen nach DSGVO und DSG. In Kufstein und Salzburg oder inhouse in ganz Tirol und Salzburg. 3 Stunden, 350 € zzgl. MwSt.
+**Meta Description:** DSGVO Seminar für Geschäftsführungen nach DSGVO und DSG. In Kufstein und Salzburg oder inhouse in ganz Tirol und Salzburg. 3 Stunden, 350 € zzgl. MwSt.
 
 ## Hero
 
 **Eyebrow:** Seminar · DSGVO und DSG
 **H1:** DSGVO Seminar für Geschäftsführungen in Österreich
-**Lead:** In diesem praxisnahen Seminar erhalten Geschäftsführer und Entscheider einen klaren Überblick über die DSGVO – ihre Pflichten, ihre Haftung und die konkreten Anforderungen an ihr Unternehmen. Ohne Juristendeutsch, direkt anwendbar.
+**Lead:** In diesem praxisnahen Seminar erhalten Geschäftsführer und Entscheider einen klaren Überblick über die DSGVO, ihre Pflichten, ihre Haftung und die konkreten Anforderungen an ihr Unternehmen. Ohne Juristendeutsch, direkt anwendbar.
 **Hinweis:** In Österreich gilt neben der DSGVO das Datenschutzgesetz (DSG). Zuständig für die Aufsicht ist die Datenschutzbehörde in Wien. Das Seminar zeigt Ihnen, was beides für Ihr Unternehmen bedeutet.
 
 ## Eckdaten
 
 - **Dauer:** 3 Stunden
-- **Teilnehmer:** min. 2 – max. 8
-- **Uhrzeit:** 09:00 – 12:00 Uhr
+- **Teilnehmer:** min. 2, max. 8
+- **Uhrzeit:** 09:00, 12:00 Uhr
 - **Format:** Präsenz / Inhouse
 - **Preis:** 350,00 € zzgl. MwSt. pro Teilnehmer / Buchung
 
@@ -614,10 +657,10 @@ Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilneh
 - Haftung der Geschäftsführung nach § 25 GmbHG: Die Haftungsbeschränkung fällt weg, wenn Ihnen persönlich ein Fehlverhalten nachgewiesen wird, etwa durch Organisationsverschulden, Vorsatz oder grobe Fahrlässigkeit oder strafrechtliche Verstöße
 - Verarbeitungsverzeichnis: Typische Fehler in KMU, aktuelle Bußgelder und Bereiche, die häufig übersehen werden
 - Verarbeitungsverzeichnis und Rollen: Wer ist verantwortlich für welche Daten
-- Datenschutz-Folgenabschätzung: Wann ist eine DSFA gefordert und wie wird sie durchgeführt
-- Praktische Umsetzung: Erstellung eines 30-Tage-Umsetzungsplans, Quick Wins für sofortige Verbesserungen und weitere Empfehlungen
+- Datenschutz Folgenabschätzung: Wann ist eine DSFA gefordert und wie wird sie durchgeführt
+- Praktische Umsetzung: Erstellung eines 30 Tage Umsetzungsplans, Quick Wins für sofortige Verbesserungen und weitere Empfehlungen
 - Praxisbeispiele: Wie Datenschutz in bestehende Unternehmensprozesse eingebunden werden kann und wie Maßnahmen im Team umgesetzt werden
-- Dokumentation: Mustertexte, Tools und Checklisten für die Datenschutzdokumentation und Überwachung der DSGVO-Konformität
+- Dokumentation: Mustertexte, Tools und Checklisten für die Datenschutzdokumentation und Überwachung der DSGVO Konformität
 
 ## Zielgruppe
 
@@ -635,7 +678,7 @@ Das DSGVO Seminar für Geschäftsführungen findet in Präsenz in Kufstein und i
 
 ## Voraussetzungen
 
-- Keine besonderen Vorkenntnisse notwendig. PC- bzw. Internet-Grundkenntnisse von Vorteil.
+- Keine besonderen Vorkenntnisse notwendig. PC- bzw. Internet Grundkenntnisse von Vorteil.
 
 ## Was nicht Bestandteil ist
 
@@ -647,7 +690,7 @@ Das DSGVO Seminar für Geschäftsführungen findet in Präsenz in Kufstein und i
 ## Abschluss
 
 - Praxisnahe Seminarunterlagen
-- 30-Tage-Umsetzungsplan
+- 30 Tage Umsetzungsplan
 - Tools & Vorlagen für Prozesse
 - Klarheit über Risiken & Handlungsoptionen
 
@@ -671,29 +714,29 @@ Ihr Unternehmen sitzt in Deutschland? Dann ist das DSGVO Seminar für Geschäfts
 
 12.11.2026 (ausgebucht) · 26.11.2026 · 10.12.2026 · 17.12.2026 · oder individueller Termin
 
-## Anfrage-Formular
+## Anfrage Formular
 
-Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilnehmer (2–8), Seminar-Ort (Inhouse / Kufstein, Tirol / Salzburg), Seminartermin, Anforderungen & Ziele, Einwilligung.
+Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilnehmer (2 bis 8), Seminar Ort (Inhouse / Kufstein, Tirol / Salzburg), Seminartermin, Anforderungen & Ziele, Einwilligung.
 
 ---
 
 # 4b. DSGVO Seminar Deutschland (dsgvo-seminar-deutschland.html)
 
 **Title:** DSGVO Seminar für Geschäftsführungen in Rosenheim und München
-**Meta-Description:** DSGVO Seminar für Geschäftsführungen nach DSGVO und BDSG. In Rosenheim und München oder inhouse in Ihrem Unternehmen. 3 Stunden, 350 € zzgl. MwSt.
+**Meta Description:** DSGVO Seminar für Geschäftsführungen nach DSGVO und BDSG. In Rosenheim und München oder inhouse in Ihrem Unternehmen. 3 Stunden, 350 € zzgl. MwSt.
 
 ## Hero
 
 **Eyebrow:** Seminar · DSGVO und BDSG
 **H1:** DSGVO Seminar für Geschäftsführungen in Deutschland
-**Lead:** In diesem praxisnahen Seminar erhalten Geschäftsführer und Entscheider einen klaren Überblick über die DSGVO – ihre Pflichten, ihre Haftung und die konkreten Anforderungen an ihr Unternehmen. Ohne Juristendeutsch, direkt anwendbar.
+**Lead:** In diesem praxisnahen Seminar erhalten Geschäftsführer und Entscheider einen klaren Überblick über die DSGVO, ihre Pflichten, ihre Haftung und die konkreten Anforderungen an ihr Unternehmen. Ohne Juristendeutsch, direkt anwendbar.
 **Hinweis:** In Deutschland gilt neben der DSGVO das Bundesdatenschutzgesetz (BDSG). Für Unternehmen in Bayern ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA) zuständig. Das Seminar zeigt Ihnen, was beides für Ihr Unternehmen bedeutet.
 
 ## Eckdaten
 
 - **Dauer:** 3 Stunden
-- **Teilnehmer:** min. 2 – max. 8
-- **Uhrzeit:** 09:00 – 12:00 Uhr
+- **Teilnehmer:** min. 2, max. 8
+- **Uhrzeit:** 09:00, 12:00 Uhr
 - **Format:** Präsenz / Inhouse
 - **Preis:** 350,00 € zzgl. MwSt. pro Teilnehmer / Buchung
 
@@ -704,10 +747,10 @@ Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilneh
 - Haftung der Geschäftsführung nach § 43 GmbHG: Die Haftungsbeschränkung fällt weg, wenn Ihnen persönlich ein Fehlverhalten nachgewiesen wird, etwa durch Organisationsverschulden, Vorsatz oder grobe Fahrlässigkeit oder strafrechtliche Verstöße
 - Verarbeitungsverzeichnis: Typische Fehler in KMU, aktuelle Bußgelder und Bereiche, die häufig übersehen werden
 - Verarbeitungsverzeichnis und Rollen: Wer ist verantwortlich für welche Daten
-- Datenschutz-Folgenabschätzung: Wann ist eine DSFA gefordert und wie wird sie durchgeführt
-- Praktische Umsetzung: Erstellung eines 30-Tage-Umsetzungsplans, Quick Wins für sofortige Verbesserungen und weitere Empfehlungen
+- Datenschutz Folgenabschätzung: Wann ist eine DSFA gefordert und wie wird sie durchgeführt
+- Praktische Umsetzung: Erstellung eines 30 Tage Umsetzungsplans, Quick Wins für sofortige Verbesserungen und weitere Empfehlungen
 - Praxisbeispiele: Wie Datenschutz in bestehende Unternehmensprozesse eingebunden werden kann und wie Maßnahmen im Team umgesetzt werden
-- Dokumentation: Mustertexte, Tools und Checklisten für die Datenschutzdokumentation und Überwachung der DSGVO-Konformität
+- Dokumentation: Mustertexte, Tools und Checklisten für die Datenschutzdokumentation und Überwachung der DSGVO Konformität
 
 ## Zielgruppe
 
@@ -725,7 +768,7 @@ Das DSGVO Seminar für Geschäftsführungen findet in Präsenz in Rosenheim und 
 
 ## Voraussetzungen
 
-- Keine besonderen Vorkenntnisse notwendig. PC- bzw. Internet-Grundkenntnisse von Vorteil.
+- Keine besonderen Vorkenntnisse notwendig. PC- bzw. Internet Grundkenntnisse von Vorteil.
 
 ## Was nicht Bestandteil ist
 
@@ -737,7 +780,7 @@ Das DSGVO Seminar für Geschäftsführungen findet in Präsenz in Rosenheim und 
 ## Abschluss
 
 - Praxisnahe Seminarunterlagen
-- 30-Tage-Umsetzungsplan
+- 30 Tage Umsetzungsplan
 - Tools & Vorlagen für Prozesse
 - Klarheit über Risiken & Handlungsoptionen
 
@@ -761,24 +804,24 @@ Ihr Unternehmen sitzt in Österreich? Dann ist das DSGVO Seminar für Geschäfts
 
 12.11.2026 (ausgebucht) · 26.11.2026 · 08.12.2026 · oder individueller Termin
 
-## Anfrage-Formular
+## Anfrage Formular
 
-Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilnehmer (2–8), Seminar-Ort (Inhouse / Rosenheim / München), Seminartermin, Anforderungen & Ziele, Einwilligung.
+Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilnehmer (2 bis 8), Seminar Ort (Inhouse / Rosenheim / München), Seminartermin, Anforderungen & Ziele, Einwilligung.
 
 ---
 
 # 5. Downloads (downloads.html)
 
 **Title:** Downloads
-**Meta-Description:** Kostenlose Datenschutz-Unterlagen, Checklisten und Leitfäden für KMU und Geschäftsführungen — zum Download bereitgestellt von Datenschutz Kroes.
+**Meta Description:** Kostenlose Datenschutz Unterlagen, Checklisten und Leitfäden für KMU und Geschäftsführungen, zum Download bereitgestellt von Datenschutz Kroes.
 
-**Hero-Eyebrow:** Kostenlose Unterlagen
-**H1:** Datenschutz-Wissen zum Mitnehmen.
-**Lead:** Checklisten, Leitfäden, Vorlagen und Benennungsurkunde — kostenlos für Inhaber, Geschäftsführungen und Verantwortliche. Einfach herunterladen und direkt einsetzen.
+**Hero Eyebrow:** Kostenlose Unterlagen
+**H1:** Datenschutz Wissen zum Mitnehmen.
+**Lead:** Checklisten, Leitfäden, Vorlagen und Benennungsurkunde, kostenlos für Inhaber, Geschäftsführungen und Verantwortliche. Einfach herunterladen und direkt einsetzen.
 
 **Hinweis:** Alle Unterlagen sind kostenlos. Keine Registrierung erforderlich.
 
-**Filter-Kategorien:** Alle / Checklisten / Leitfäden / Vorlagen
+**Filter Kategorien:** Alle / Checklisten / Leitfäden / Vorlagen
 
 ## Checklisten (5 Dokumente)
 
@@ -870,11 +913,11 @@ Pflichtfelder: Anrede, Vorname, Nachname, Firma, E-Mail, Telefon, Anzahl Teilneh
 **H1:** Benennungsurkunde
 **Lead:** Füllen Sie das Formular aus und drucken Sie die fertige Benennungsurkunde für Ihre Unterlagen.
 
-**Subtitle:** Benennung zum externen Datenschutzbeauftragten · Art. 37–39 DSGVO
+**Subtitle:** Benennung zum externen Datenschutzbeauftragten · Art. 37 bis 39 DSGVO
 
 **Verwendung:** Felder des Auftraggebers ausfüllen, Dokument drucken, gemeinsam mit Alexander Kroes unterzeichnen. Je eine Ausfertigung verbleibt beim Auftraggeber und beim Datenschutzbeauftragten.
 
-## Formular-Felder
+## Formular Felder
 
 ### Auftraggeber (Ihr Unternehmen)
 - Unternehmen / Firma (Pflicht)
@@ -894,14 +937,14 @@ Auftraggeber (Ort, Datum, Unterschrift) · Datenschutzbeauftragter (Ort: Kufstei
 
 ## Rechtliche Grundlage und Aufgaben
 
-Die Auftraggeberin/der Auftraggeber bestellt Alexander Kroes (Datenschutz Kroes) zum externen Datenschutzbeauftragten im Sinne der Art. 37–39 DSGVO und § 38 BDSG.
+Die Auftraggeberin/der Auftraggeber bestellt Alexander Kroes (Datenschutz Kroes) zum externen Datenschutzbeauftragten im Sinne der Art. 37 bis 39 DSGVO und § 38 BDSG.
 
 Der Datenschutzbeauftragte ist bei der Ausführung seiner Tätigkeit weisungsfrei. Er wird durch die Geschäftsleitung unterstützt, hat Anspruch auf ordnungsgemäße und frühzeitige Einbindung in datenschutzrechtliche Fragestellungen und auf die notwendige Unterstützung durch das Unternehmen.
 
 **Aufgaben gemäß Art. 39 Abs. 1 DSGVO:**
 a) Unterrichtung und Beratung des Verantwortlichen oder Auftragsverarbeiters und der Beschäftigten hinsichtlich ihrer Pflichten nach DSGVO und sonstigen Datenschutzvorschriften;
 b) Überwachung der Einhaltung der DSGVO und anderer Datenschutzvorschriften, einschließlich Zuweisung von Zuständigkeiten, Sensibilisierung und Schulung der Mitarbeiter;
-c) Beratung — auf Anfrage — zur Datenschutz-Folgenabschätzung und Überwachung ihrer Durchführung gemäß Art. 35 DSGVO;
+c) Beratung, auf Anfrage, zur Datenschutz Folgenabschätzung und Überwachung ihrer Durchführung gemäß Art. 35 DSGVO;
 d) Zusammenarbeit mit der Aufsichtsbehörde;
 e) Tätigkeit als Anlaufstelle für die Aufsichtsbehörde, einschließlich vorheriger Konsultation gemäß Art. 36 DSGVO.
 
@@ -917,7 +960,7 @@ Der Datenschutzbeauftragte trägt gemäß Art. 39 Abs. 2 DSGVO bei der Aufgabene
 **Stand:** April 2026
 
 ## Anbieter
-**Alexander Kroes e.U. – Datenschutz Kroes**
+**Alexander Kroes e.U., Datenschutz Kroes**
 Glatzham 19
 6252 Breitenbach am Inn
 Österreich
@@ -926,10 +969,10 @@ Glatzham 19
 - **E-Mail:** info@datenschutz-kroes.at
 
 ## Unternehmensgegenstand
-Externe Datenschutzberatung und Datenschutzbeauftragter-Service gemäß DSGVO
+Externe Datenschutzberatung und Datenschutzbeauftragter Service gemäß DSGVO
 
 ## Unternehmensdaten
-- **UID-Nummer:** ATU81332979
+- **UID Nummer:** ATU81332979
 - **Firmenbuchnummer:** FN 639208 m (Landesgericht Innsbruck)
 - **Unternehmensform:** Eingetragenes Einzelunternehmen
 
@@ -954,7 +997,7 @@ EXALI
 Österreichisches Recht. Gerichtsstand: Landesgericht Innsbruck.
 
 ## Streitbeilegung
-EU-Plattform für Online-Streitbeilegung: https://ec.europa.eu/consumers/odr/
+EU Plattform für Online Streitbeilegung: https://ec.europa.eu/consumers/odr/
 Datenschutz Kroes nimmt nicht an Streitbeilegungsverfahren vor Verbraucherschlichtungsstellen teil.
 
 ---
@@ -965,7 +1008,7 @@ Datenschutz Kroes nimmt nicht an Streitbeilegungsverfahren vor Verbraucherschlic
 **Stand:** Juni 2026, letzte Anpassung November 2026 (Formulare über Formspree)
 
 ## 1. Verantwortlicher
-Alexander Kroes e.U. – Datenschutz Kroes, Glatzham 19, 6252 Breitenbach am Inn, Österreich. Büro: Unterer Stadtplatz 11, 6330 Kufstein. E-Mail: info@datenschutz-kroes.at. UID: ATU81332979, FN 639208 m (LG Innsbruck).
+Alexander Kroes e.U., Datenschutz Kroes, Glatzham 19, 6252 Breitenbach am Inn, Österreich. Büro: Unterer Stadtplatz 11, 6330 Kufstein. E-Mail: info@datenschutz-kroes.at. UID: ATU81332979, FN 639208 m (LG Innsbruck).
 
 ## 2. Allgemeines zur Datenverarbeitung
 Verarbeitung personenbezogener Daten nur soweit zur Bereitstellung der Website und Leistungen erforderlich, regelmäßig nur nach Einwilligung.
@@ -976,81 +1019,81 @@ Verarbeitung personenbezogener Daten nur soweit zur Bereitstellung der Website u
 - Rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c DSGVO)
 - Berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO), z. B. Bereitstellung und Sicherheit der Website
 
-## 4. Hosting und Server-Log-Dateien
+## 4. Hosting und Server Log Dateien
 
 **Hosting:** IONOS SE, Elgendorfer Str. 57, 56410 Montabaur, Deutschland. AVV gemäß Art. 28 DSGVO. Server in Deutschland.
 
-**Server-Log-Dateien:** IP-Adresse, Datum/Uhrzeit, abgerufene Datei, Datenmenge, HTTP-Status, Browsertyp/-version, Betriebssystem, Referrer-URL. Löschung in der Regel nach 30 Tagen. Rechtsgrundlage Art. 6 Abs. 1 lit. f DSGVO.
+**Server Log Dateien:** IP Adresse, Datum/Uhrzeit, abgerufene Datei, Datenmenge, HTTP Status, Browsertyp/-version, Betriebssystem, Referrer URL. Löschung in der Regel nach 30 Tagen. Rechtsgrundlage Art. 6 Abs. 1 lit. f DSGVO.
 
-## 5. SSL-/TLS-Verschlüsselung
-Let's Encrypt, https-Verbindung.
+## 5. SSL/TLS Verschlüsselung
+Let's Encrypt, https Verbindung.
 
 ## 6. Kontaktaufnahme
 
 **6.1 E-Mail/Telefon:** Verarbeitung der mitgeteilten Daten zur Bearbeitung der Anfrage; Löschung, sobald nicht mehr erforderlich.
 
-**6.2 Rückruf-Formular:** Name, Unternehmen, Telefonnummer. Übermittlung über Formspree (siehe 6.9). Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO. Löschung spätestens nach sechs Monaten, wenn kein Vertrag zustande kommt.
+**6.2 Rückruf Formular:** Name, Unternehmen, Telefonnummer. Übermittlung über Formspree (siehe 6.9). Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO. Löschung spätestens nach sechs Monaten, wenn kein Vertrag zustande kommt.
 
-**6.3 Seminar-Anfrage-Formular** (NIS2 Schulung Österreich und Deutschland, DSGVO Seminar): Anrede, Titel (optional), Vor- und Nachname, Firma, Website (optional), E-Mail, Telefon, Teilnehmerzahl, Seminarort, Termin, Anforderungen und Ziele. Übermittlung über Formspree (siehe 6.9). Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO. Löschung spätestens nach sechs Monaten, wenn kein Vertrag zustande kommt.
+**6.3 Seminar Anfrage Formular** (NIS2 Schulung Österreich und Deutschland, DSGVO Seminar): Anrede, Titel (optional), Vor- und Nachname, Firma, Website (optional), E-Mail, Telefon, Teilnehmerzahl, Seminarort, Termin, Anforderungen und Ziele. Übermittlung über Formspree (siehe 6.9). Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO. Löschung spätestens nach sechs Monaten, wenn kein Vertrag zustande kommt.
 
 **6.4 Benennungsurkunde:** Unternehmensname, Anrede, Titel, Vor- und Nachname, E-Mail, Datum. Verarbeitung ausschließlich lokal im Browser; das PDF wird clientseitig erzeugt, keine Übermittlung an einen Server.
 
-**6.5 NIS2 Selbsttest-Quiz:** Fragen und Auswertung laufen lokal im Browser, das Ergebnis-PDF entsteht auf dem Gerät. Nur wenn das Ergebnis-Formular abgesendet wird, werden Name (Pflicht), optional E-Mail, Firma, Branche, Telefon, Newsletter-Einwilligung sowie Quiz-Antworten und Ergebnis an info@datenschutz-kroes.at übermittelt, technisch über Formspree (siehe 6.9). Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO, für den Newsletter Art. 6 Abs. 1 lit. a DSGVO. Löschung spätestens nach sechs Monaten ohne Mandat. Das Ergebnis ist eine unverbindliche Orientierung.
+**6.5 NIS2 Selbsttest Quiz:** Fragen und Auswertung laufen lokal im Browser, das Ergebnis PDF entsteht auf dem Gerät. Nur wenn das Ergebnis Formular abgesendet wird, werden Name (Pflicht), optional E-Mail, Firma, Branche, Telefon, Newsletter Einwilligung sowie Quiz Antworten und Ergebnis an info@datenschutz-kroes.at übermittelt, technisch über Formspree (siehe 6.9). Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO, für den Newsletter Art. 6 Abs. 1 lit. a DSGVO. Löschung spätestens nach sechs Monaten ohne Mandat. Das Ergebnis ist eine unverbindliche Orientierung.
 
-**6.6 Quick-Check-Terminbuchung (Cal.com und Microsoft Teams):** Buchung über Cal.com, Inc. (USA; EU-U.S. Data Privacy Framework, ergänzend Standardvertragsklauseln, AVV). Verarbeitet werden Name, E-Mail, Firma (optional), Zeit-Slot und technische Verbindungsdaten. Der Termin selbst läuft über Microsoft Teams (Microsoft Ireland Operations Limited; mögliche Übermittlung an Microsoft Corporation USA auf Grundlage DPF und Standardvertragsklauseln; DPA). Keine Aufzeichnung. Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO.
+**6.6 Quick Check Terminbuchung (Cal.com und Microsoft Teams):** Buchung über Cal.com, Inc. (USA; EU U.S. Data Privacy Framework, ergänzend Standardvertragsklauseln, AVV). Verarbeitet werden Name, E-Mail, Firma (optional), Zeit Slot und technische Verbindungsdaten. Der Termin selbst läuft über Microsoft Teams (Microsoft Ireland Operations Limited; mögliche Übermittlung an Microsoft Corporation USA auf Grundlage DPF und Standardvertragsklauseln; DPA). Keine Aufzeichnung. Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO.
 
-**6.7 Kombi-Anfrage-Formular (Tally):** Anfrage für ein ISMS und DSB Bundle über Tally BV, Lochristi, Belgien. Verarbeitung in der EU, kein Drittlandtransfer, AVV. Automatische Eingangsbestätigung per E-Mail. Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO.
+**6.7 Kombi Anfrage Formular (Tally):** Anfrage für ein ISMS und DSB Bundle über Tally BV, Lochristi, Belgien. Verarbeitung in der EU, kein Drittlandtransfer, AVV. Automatische Eingangsbestätigung per E-Mail. Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO.
 
-**6.8 Online-Meetings über Zoom:** Zoom Video Communications, Inc. (USA; DPF, ergänzend Standardvertragsklauseln, Zoom Data Processing Agreement). Keine Aufzeichnung ohne gesonderte Einwilligung. Meeting-Metadaten werden nach spätestens 30 Tagen gelöscht. Rechtsgrundlage Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO.
+**6.8 Online Meetings über Zoom:** Zoom Video Communications, Inc. (USA; DPF, ergänzend Standardvertragsklauseln, Zoom Data Processing Agreement). Keine Aufzeichnung ohne gesonderte Einwilligung. Meeting Metadaten werden nach spätestens 30 Tagen gelöscht. Rechtsgrundlage Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO.
 
-**6.9 Formspree:** Formspree, Inc., 340 S Lemon Ave #9007, Walnut, CA 91789, USA. Eingesetzt für die Kontaktformulare der Branchenseiten (Steuerberater, Arztpraxen, Handwerk) sowie für Rückruf-Formular (6.2), Seminar-Anfrage-Formular (6.3) und NIS2 Quiz (6.5). Drittlandtransfer auf Grundlage von Standardvertragsklauseln gemäß Art. 46 Abs. 2 lit. c DSGVO; AVV gemäß Art. 28 DSGVO. Einsendungen im Formspree-Konto werden nach Abschluss der Bearbeitung manuell entfernt.
+**6.9 Formspree:** Formspree, Inc., 340 S Lemon Ave #9007, Walnut, CA 91789, USA. Eingesetzt für die Kontaktformulare der Branchenseiten (Steuerberater, Arztpraxen, Handwerk) sowie für Rückruf Formular (6.2), Seminar Anfrage Formular (6.3) und NIS2 Quiz (6.5). Drittlandtransfer auf Grundlage von Standardvertragsklauseln gemäß Art. 46 Abs. 2 lit. c DSGVO; AVV gemäß Art. 28 DSGVO. Einsendungen im Formspree Konto werden nach Abschluss der Bearbeitung manuell entfernt.
 
 ## 7. Newsletter
 
 Daten: Vor- und Nachname, E-Mail, Unternehmen (optional). Versand über **Brevo** (Sendinblue SAS, 7 rue de Madrid, 75008 Paris, Frankreich). Speicherung auf Servern in der EU. AVV gemäß Art. 28 DSGVO.
 
-Technische Übermittlung über einen **Cloudflare Worker** als Proxy zur Brevo-API (Cloudflare, Inc., USA; im EWR Cloudflare Germany GmbH, München). Keine dauerhafte Speicherung bei Cloudflare; Cloudflare ist nach dem EU-U.S. Data Privacy Framework zertifiziert.
+Technische Übermittlung über einen **Cloudflare Worker** als Proxy zur Brevo API (Cloudflare, Inc., USA; im EWR Cloudflare Germany GmbH, München). Keine dauerhafte Speicherung bei Cloudflare; Cloudflare ist nach dem EU U.S. Data Privacy Framework zertifiziert.
 
-Double-Opt-In-Verfahren. Rechtsgrundlage Art. 6 Abs. 1 lit. a DSGVO. Widerruf jederzeit über den Abmeldelink oder per E-Mail. Löschung unverzüglich nach Abmeldung.
+Double Opt In Verfahren. Rechtsgrundlage Art. 6 Abs. 1 lit. a DSGVO. Widerruf jederzeit über den Abmeldelink oder per E-Mail. Löschung unverzüglich nach Abmeldung.
 
 ## 8. Eingebettete Inhalte (YouTube)
 
-YouTube von Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Irland) im erweiterten Datenschutzmodus (`youtube-nocookie.com`). Zwei-Klick-Lösung: Vor dem aktiven Abspielen werden keine Daten an YouTube übertragen. Rechtsgrundlage Art. 6 Abs. 1 lit. a DSGVO.
+YouTube von Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Irland) im erweiterten Datenschutzmodus (`youtube-nocookie.com`). Zwei Klick Lösung: Vor dem aktiven Abspielen werden keine Daten an YouTube übertragen. Rechtsgrundlage Art. 6 Abs. 1 lit. a DSGVO.
 
-## 9. Social-Media-Links
+## 9. Social Media Links
 Einfache Hyperlinks zu den Profilen bei Facebook, Instagram, LinkedIn und YouTube, keine Plugins. Datenübermittlung erst nach Klick.
 
 ## 10. Schriftarten
-DM Sans und DM Mono, lokal auf dem Server gespeichert, **keine** Verbindung zu Google-Servern.
+DM Sans und DM Mono, lokal auf dem Server gespeichert, **keine** Verbindung zu Google Servern.
 
-## 11. Cookies und Cookie-Banner
+## 11. Cookies und Cookie Banner
 
 **Kategorien:**
 - Notwendig (immer aktiv, keine Einwilligung nötig)
 - Präferenzen (aktuell nicht im Einsatz)
 - Statistiken (Google Analytics 4, nur bei ausdrücklicher Einwilligung)
-- Marketing (eingebettete YouTube-Videos, nur bei Einwilligung)
+- Marketing (eingebettete YouTube Videos, nur bei Einwilligung)
 
-**Optionen:** Ablehnen / Auswahl erlauben / Alle zulassen, gleichwertig. Privacy by Default. Einwilligungsnachweis mit Zeitstempel, Kategorien, Methode und Versions-ID nur im localStorage des Browsers, keine Übertragung an den Server. Gültigkeit 1 Jahr. Rechtsgrundlage Art. 6 Abs. 1 lit. a DSGVO bzw. Art. 6 Abs. 1 lit. f DSGVO i.V.m. § 165 Abs. 3 TKG 2021.
+**Optionen:** Ablehnen / Auswahl erlauben / Alle zulassen, gleichwertig. Privacy by Default. Einwilligungsnachweis mit Zeitstempel, Kategorien, Methode und Versions ID nur im localStorage des Browsers, keine Übertragung an den Server. Gültigkeit 1 Jahr. Rechtsgrundlage Art. 6 Abs. 1 lit. a DSGVO bzw. Art. 6 Abs. 1 lit. f DSGVO i.V.m. § 165 Abs. 3 TKG 2021.
 
 **Verwendete Technologien:**
 
 | Bezeichnung | Zweck | Kategorie | Speicherort | Speicherdauer |
 |---|---|---|---|---|
 | dsk_cookie_consent_v2 | Einwilligungsnachweis | Notwendig | localStorage (Browser) | 1 Jahr |
-| YouTube-Embed (optional) | Laden eingebetteter Videos | Marketing | Drittanbieter-Cookies (Google Ireland Ltd.) | bis zu 2 Jahre |
-| _ga | Client-ID Google Analytics 4 | Statistiken | Cookie (First-Party) | 2 Jahre |
-| _ga_VEP7SSRXMT | Session-Status Google Analytics 4 | Statistiken | Cookie (First-Party) | 2 Jahre |
+| YouTube Embed (optional) | Laden eingebetteter Videos | Marketing | Drittanbieter Cookies (Google Ireland Ltd.) | bis zu 2 Jahre |
+| _ga | Client ID Google Analytics 4 | Statistiken | Cookie (First Party) | 2 Jahre |
+| _ga_VEP7SSRXMT | Session Status Google Analytics 4 | Statistiken | Cookie (First Party) | 2 Jahre |
 
 ## 12. Google Analytics 4
 
-Google Analytics 4 der Google Ireland Limited mit **Consent Mode v2**. Ohne Einwilligung werden nur anonymisierte Signale ohne Cookies und ohne User-ID gesendet; personenbezogene Nutzungsdaten erst nach Zustimmung zur Kategorie „Statistiken“. Rechtsgrundlage Art. 6 Abs. 1 lit. a DSGVO. Mögliche Übermittlung an Google LLC (USA) auf Grundlage des EU-U.S. Data Privacy Framework, ergänzend Standardvertragsklauseln. Cookies maximal 2 Jahre, Rohdaten bei Google 14 Monate. Widerruf jederzeit über die Cookie-Einstellungen.
+Google Analytics 4 der Google Ireland Limited mit **Consent Mode v2**. Ohne Einwilligung werden nur anonymisierte Signale ohne Cookies und ohne User ID gesendet; personenbezogene Nutzungsdaten erst nach Zustimmung zur Kategorie „Statistiken“. Rechtsgrundlage Art. 6 Abs. 1 lit. a DSGVO. Mögliche Übermittlung an Google LLC (USA) auf Grundlage des EU U.S. Data Privacy Framework, ergänzend Standardvertragsklauseln. Cookies maximal 2 Jahre, Rohdaten bei Google 14 Monate. Widerruf jederzeit über die Cookie Einstellungen.
 
 ## 13. Cloudflare Web Analytics
 
 Cookielose Reichweitenmessung der Cloudflare, Inc. (USA; im EWR Cloudflare Germany GmbH, München). Keine Cookies, kein localStorage, kein Fingerprinting, keine Profilbildung; nur aggregierte Kennzahlen wie Seitenaufrufe, Referrer, Browser, Land und Core Web Vitals. Rechtsgrundlage Art. 6 Abs. 1 lit. f DSGVO. DPF Zertifizierung, ergänzend Standardvertragsklauseln und AVV. Aggregierte Daten maximal sechs Monate. Widerspruch über „Do Not Track“, GPC oder Blockieren von static.cloudflareinsights.com.
 
-Darüber hinaus keine weiteren Tracking-, Analyse- oder Werbe-Tools (z. B. kein Matomo, kein Facebook Pixel).
+Darüber hinaus keine weiteren Tracking-, Analyse- oder Werbe Tools (z. B. kein Matomo, kein Facebook Pixel).
 
 ## 14. Betroffenenrechte (DSGVO)
 - Auskunftsrecht (Art. 15 DSGVO)
@@ -1072,12 +1115,12 @@ Stand Juni 2026. Die jeweils aktuelle Fassung ist auf datenschutz.html abrufbar.
 
 ---
 
-# 9. Newsletter-Leseprobe (newsletter-leseprobe.html)
+# 9. Newsletter Leseprobe (newsletter-leseprobe.html)
 
-**Title:** Newsflash – Leseprobe
-**Meta-Description:** Leseprobe des monatlichen Datenschutz-Newsletters für Inhaber, Geschäftsführungen und Verantwortliche.
+**Title:** Newsflash, Leseprobe
+**Meta Description:** Leseprobe des monatlichen Datenschutz Newsletters für Inhaber, Geschäftsführungen und Verantwortliche.
 
-Beispielausgabe des Newsflash-Newsletters mit aktuellen Datenschutz-News, praxisnahen Tipps und Hinweisen auf Bußgeldentscheidungen — kompakt, ohne Juristendeutsch, monatlich. Anmeldung über die Startseite (#newsletter).
+Beispielausgabe des Newsflash Newsletters mit aktuellen Datenschutz News, praxisnahen Tipps und Hinweisen auf Bußgeldentscheidungen, kompakt, ohne Juristendeutsch, monatlich. Anmeldung über die Startseite (#newsletter).
 
 ---
 
@@ -1085,7 +1128,7 @@ Beispielausgabe des Newsflash-Newsletters mit aktuellen Datenschutz-News, praxis
 
 **URL:** https://datenschutz-kroes.at/datenschutz-blog/schreiben-datenschutzbehoerde-richtig-reagieren/
 **Veröffentlicht:** 20. November 2026 · **Autor:** Alexander Kroes · **Kategorie:** Datenschutzbehörde
-**Meta-Description:** Post von der Datenschutzbehörde: die ersten 48 Stunden, Antwortpflicht, Fristverlängerung, Akteneinsicht und der richtige Aufbau der Antwort. Mit Checkliste für Österreich und Deutschland.
+**Meta Description:** Post von der Datenschutzbehörde: die ersten 48 Stunden, Antwortpflicht, Fristverlängerung, Akteneinsicht und der richtige Aufbau der Antwort. Mit Checkliste für Österreich und Deutschland.
 
 ## Das Wichtigste in Kürze
 - Antworten ist Pflicht: Unternehmen müssen mit der Aufsichtsbehörde zusammenarbeiten (Art. 31 DSGVO).
@@ -1142,15 +1185,211 @@ Checkliste zum Abhaken (PDF, 3 Seiten) im Downloadbereich: https://datenschutz-k
 
 ---
 
+# 11. Weitere Seiten (Kurzprofile)
+
+## Externer Datenschutzbeauftragter Tirol
+
+**URL:** https://datenschutz-kroes.at/tirol/
+**Inhalt:** Externer Datenschutzbeauftragter für Tiroler KMU. Alexander Kroes, zertifizierter DSB, berät Unternehmen in Innsbruck, Kufstein, Wörgl und ganz Tirol zu DSGVO und DSG.
+
+## Externer Datenschutzbeauftragter München
+
+**URL:** https://datenschutz-kroes.at/muenchen/
+**Inhalt:** Externer Datenschutzbeauftragter für Münchner KMU. Alexander Kroes, zertifizierter DSB, berät Unternehmen in München, Schwabing, Bogenhausen und dem Großraum München zu DSGVO und BDSG.
+
+## Externer Datenschutzbeauftragter Salzburg
+
+**URL:** https://datenschutz-kroes.at/salzburg/
+**Inhalt:** Externer Datenschutzbeauftragter für Salzburger KMU. Alexander Kroes, zertifizierter DSB, berät Unternehmen in Salzburg, Hallein und im Salzburger Land zu DSGVO und DSG.
+
+## Externer Datenschutzbeauftragter Rosenheim
+
+**URL:** https://datenschutz-kroes.at/rosenheim/
+**Inhalt:** Externer Datenschutzbeauftragter für Rosenheimer KMU. Alexander Kroes, zertifizierter DSB, berät Unternehmen in Rosenheim, Wasserburg, Prien und dem bayerischen Oberland zu DSGVO und BDSG.
+
+## Datenschutzbeauftragter für Arztpraxen
+
+**URL:** https://datenschutz-kroes.at/arztpraxen/
+**Inhalt:** Externer Datenschutzbeauftragter speziell für Arztpraxen. Alexander Kroes berät Ärzte zu DSGVO, BDSG und ärztlicher Schweigepflicht. Patientendaten, Praxissoftware, TI Anbindung und AVV praxisgerecht umgesetzt.
+
+## Datenschutzbeauftragter für Handwerksbetriebe
+
+**URL:** https://datenschutz-kroes.at/handwerk/
+**Inhalt:** Externer Datenschutzbeauftragter speziell für Handwerksbetriebe. Alexander Kroes berät Handwerker zu DSGVO, BDSG und Kundendatenschutz. WhatsApp, Baustellen Fotos, mobile Geräte und AVV praxisgerecht geregelt.
+
+## Datenschutzbeauftragter für Steuerberater
+
+**URL:** https://datenschutz-kroes.at/steuerberater/
+**Inhalt:** Externer Datenschutzbeauftragter speziell für Steuerkanzleien. Alexander Kroes berät Steuerberater zu DSGVO, BDSG und Berufsrecht. Mandantendaten, DATEV, AVV und VVT kanzleigerecht umgesetzt.
+
+## Externer Datenschutzbeauftragter: Pflicht, Kosten und Aufgaben
+
+**URL:** https://datenschutz-kroes.at/externer-datenschutzbeauftragter/
+**Inhalt:** Wann brauchen Sie einen externen Datenschutzbeauftragten? Pflicht nach DSGVO und BDSG. Pakete ab 290 EUR im Monat. Alexander Kroes betreut KMU in Tirol, Salzburg und Bayern.
+
+## Webinare & Videos zu Datenschutz und NIS 2
+
+**URL:** https://datenschutz-kroes.at/webinare/
+**Inhalt:** Aufzeichnungen der Webinare von Alexander Kroes zu Datenschutz, NIS 2 und Informationssicherheit. Praxisnah für Geschäftsführung und KMU in Österreich und Deutschland, mit Kapitelmarken.
+
+## Webinar: Was Geschäftsführer nach der NIS 2 Umsetzung in Österreich nachweisen müssen
+
+**URL:** https://datenschutz-kroes.at/webinare/nis2-nachweise-geschaeftsfuehrung-oesterreich/
+**Inhalt:** Aufzeichnung des PECB Regional Webinars vom 19. November 2026: Betroffenheit, Fristen, Pflichten und Haftung der Geschäftsführung nach dem NISG 2026 und wie ein belastbarer Nachweisordner aussieht. 49 Minuten, 23 Kapitel.
+
+## DSGVO Fallbeispiele: Bußgelder und Datenpannen aus der Praxis
+
+**URL:** https://datenschutz-kroes.at/fallbeispiele.html
+**Inhalt:** Anonymisierte DSGVO Fallbeispiele aus der Beratungspraxis: Wie KMU Bußgelder vermieden, Datenpannen gemeistert und Behördenprüfungen bestanden haben. Lesen Sie echte Erfahrungen.
+
+## Externer Datenschutzberater werden: Offene Stellen
+
+**URL:** https://datenschutz-kroes.at/karriere.html
+**Inhalt:** Als externer Datenschutzberater bei Datenschutz Kroes arbeiten: Offene Stellen, Anforderungen und Initiativbewerbung. Beratung von KMU in Tirol, Salzburg, München und Rosenheim.
+
+## Presse
+
+**URL:** https://datenschutz-kroes.at/presse.html
+**Inhalt:** Pressemeldungen von Datenschutz Kroes zu Datenschutz, NIS2 und KI in Unternehmen. Alle Meldungen auf openPR.
+
+## Datenschutz Blog, Bußgelder, Branchen, How To
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/
+**Inhalt:** Praxisnaher Datenschutz Blog: aktuelle DSGVO Bußgeldfälle, branchenspezifische Risiken und konkrete How To Anleitungen für KMU. Monatlich neue Artikel.
+
+## Datenschutz Folgenabschätzung (DSFA): Wann Pflicht, wie vorgehen
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/datenschutz-folgenabschaetzung-dsfa-kmu/
+**Veröffentlicht:** 07.10.2026
+**Inhalt:** Wann ist eine Datenschutz Folgenabschätzung nach Art. 35 DSGVO Pflicht? Welche 7 Schritte führen durch die DSFA? Praxisleitfaden für KMU in Österreich.
+
+## IT Sicherheitskonzept erstellen: 7 Schritte für KMU
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/it-sicherheitskonzept-erstellen-7-schritte/
+**Veröffentlicht:** 29.09.2026
+**Inhalt:** Ein IT Sicherheitskonzept ist für KMU kein Nice to have mehr. 7 konkrete Schritte, die Verbindung zur DSGVO und warum NIS2 das Thema für viele Betriebe zur Pflicht macht.
+
+## CRA Meldepflichten ab 11. September 2026: Was Hersteller und Softwareanbieter wissen müssen
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/cyber-resilience-act-cra-meldepflichten-september-2026/
+**Veröffentlicht:** 12.09.2026
+**Inhalt:** Seit 11. September 2026 gilt die Meldepflicht des Cyber Resilience Act, auch für Bestandsprodukte. 24 Stunden Frist, ENISA Plattform, Bezug zu DSGVO und NISG 2026. Was das für Betriebe in Österreich bedeutet.
+
+## KI Inhalte kennzeichnen: Was Unternehmen ab 2. August 2026 wissen müssen
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/ki-kennzeichnungspflicht-ai-act-august-2026/
+**Veröffentlicht:** 23.07.2026
+**Inhalt:** Ab dem 2. August 2026 gilt die Kennzeichnungspflicht für KI generierte Inhalte nach Artikel 50 EU AI Act. Vier konkrete Pflichtenkreise, Bußgelder bis 15 Mio. Euro und was Ihr Unternehmen jetzt umsetzen muss.
+
+## DSGVO konforme KI Plattformen: Welche Anbieter sind sicher? (2026)
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/dsgvo-konforme-ki-plattformen-unternehmen/
+**Veröffentlicht:** 18.06.2026
+**Inhalt:** ChatGPT, Copilot und Co. DSGVO konform nutzen: Welche KI Plattformen 2026 wirklich legal sind, welche Anbieter EU Hosting bieten und was österreichische KMU vor dem Einsatz prüfen müssen.
+
+## Datenschutz im Steuerrecht: Was Steuerkanzleien und Unternehmen wissen müssen
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/datenschutz-steuerrecht-was-zu-beachten/
+**Veröffentlicht:** 16.06.2026
+**Inhalt:** Steuerkanzleien verarbeiten täglich hochsensible Finanz- und Gesundheitsdaten. Was DSGVO, BAO und AO fordern, welche Risiken drohen und was Kanzleien sofort tun müssen.
+
+## Die 10 wichtigsten Prüfbereiche der Datenschutzbehörden
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/pruefbereiche-datenschutzbehoerden/
+**Veröffentlicht:** 05.06.2026
+**Inhalt:** Was Datenschutzbehörden bei einer Prüfung wirklich kontrollieren. Die 10 wichtigsten Prüfbereiche nach DSGVO. Mit besonderem Fokus auf Steuerkanzleien.
+
+## DSGVO Compliance in 5 Schritten: Fahrplan für KMU 2026
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/dsgvo-compliance-5-schritte-kmu/
+**Veröffentlicht:** 06.05.2026
+**Inhalt:** Praxis Fahrplan: 5 konkrete Schritte zur DSGVO Compliance für KMU. Was im Audit zählt, welche Maßnahmen sofort umsetzbar sind und wo die häufigsten Fallstricke liegen.
+
+## Meta Bußgeld 1,2 Mrd. €: drei Lehren für KMU
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/meta-bussgeld-12-milliarden-lehren-kmu/
+**Veröffentlicht:** 22.04.2026
+**Inhalt:** Das höchste DSGVO Bußgeld der Geschichte: 1,2 Mrd. € gegen Meta. Drei konkrete Lehren für österreichische KMU, die US Cloud Dienste nutzen.
+
+## Datenschutz im Handwerk: 7 Fallstricke vermeiden
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/datenschutz-im-handwerk-7-fallstricke/
+**Veröffentlicht:** 08.04.2026
+**Inhalt:** Sieben typische DSGVO Risiken in Handwerksbetrieben, vom Excel Kundenstamm über WhatsApp Gruppen bis zu Baustellen Fotos. Mit konkreten Lösungen aus der Praxis.
+
+## NIS2 Richtlinie: Was österreichische KMU jetzt umsetzen müssen
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/nis2-richtlinie-was-kmu-umsetzen-muessen/
+**Veröffentlicht:** 25.03.2026
+**Inhalt:** NIS2 Pflichten nach NISG 2026 (gilt ab 1. Oktober 2026): Wer betroffen ist, welche Mindestanforderungen gelten, wie die 24 Stunden Meldekette funktioniert und welche Bußgelder drohen, kompakt für KMU.
+
+## KI und Datenschutz: ChatGPT, Copilot & Co. DSGVO konform einsetzen
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/ki-und-datenschutz-dsgvo-konform-einsetzen/
+**Veröffentlicht:** 11.03.2026
+**Inhalt:** Über 60 % der KMU nutzen KI ohne klare Rechtsgrundlage. Welche Risiken DSGVO Bußgelder auslösen, und wie KMU ChatGPT, Copilot & Co. in vier Schritten rechtssicher einsetzen.
+
+## KI und Claude: Den Anthropic Assistant DSGVO konform einsetzen
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/ki-und-claude-dsgvo-konform-einsetzen/
+**Veröffentlicht:** 25.02.2026
+**Inhalt:** Claude im Vergleich Free / Pro / Team / API: Welche Variante ist DSGVO tauglich? AVV, EU US Data Privacy Framework, EU Region, Audit Logs, kompakt für KMU.
+
+## Was ist ein ISMS, und wofür braucht Ihr Unternehmen es?
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/isms-informationssicherheitsmanagement-erklaert/
+**Veröffentlicht:** 20.05.2026
+**Inhalt:** Ein ISMS (Informationssicherheits Managementsystem) schützt Unternehmensdaten systematisch. Wie es aufgebaut ist, was ISO 27001 fordert und warum es für KMU unverzichtbar wird.
+
+## DORA: Die EU Verordnung zur digitalen Betriebsstabilität, wer betroffen ist
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/dora-verordnung-digitale-betriebsstabilitaet/
+**Veröffentlicht:** 13.05.2026
+**Inhalt:** DORA gilt seit 17. Januar 2025 für den gesamten EU Finanzsektor. Wer betroffen ist, welche fünf Säulen die Verordnung vorschreibt und was Finanzunternehmen jetzt konkret tun müssen.
+
+## Lieferketten Compliance: Überblick und Pflichten für Unternehmen
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/lieferketten-compliance-sorgfaltspflichten/
+**Veröffentlicht:** 27.05.2026
+**Inhalt:** LkSG, EU Lieferkettenrichtlinie CSDDD und NIS2 Lieferkette: Was Lieferketten Compliance heute bedeutet, wen es betrifft und welche Sorgfaltspflichten konkret gelten.
+
+## Was ist ein Datenschutz Audit und was kostet er?
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/was-ist-ein-datenschutz-audit/
+**Veröffentlicht:** 01.06.2026
+**Inhalt:** Was ein Datenschutz Audit wirklich ist, warum er für KMU existenziell wichtig ist und warum das kostenlose Mini Audit von Datenschutz Kroes der schnellste Weg zu echter Klarheit ist.
+
+## Cookie Banner: Brauchen Sie eine "Alles ablehnen" Schaltfläche?
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/cookie-banner-brauchen-alles-ablehnen-schaltflaeche/
+**Veröffentlicht:** 07.09.2026
+**Inhalt:** Muss Ihr Cookie Banner eine Alles ablehnen Schaltfläche haben? Was EuGH, DSB und EDSA fordern und welche Fehler Österreichs KMU am häufigsten machen. Praxisguide 2026.
+
+## Cyberangriff über den Zulieferer: Pflichten und Absicherung der Lieferkette
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/cyberangriff-zulieferer-lieferkette-absichern/
+**Veröffentlicht:** 04.12.2026
+**Inhalt:** Angriff über IT Dienstleister oder Softwarelieferant: welche Pflichten aus NIS2, DSGVO, CRA und DORA greifen, welche Meldefristen laufen und wie Sie Ihre Lieferkette absichern. Für Österreich und Deutschland.
+
+## Datenklassifizierung nach NIS2: Grundlage für sichere KI Nutzung
+
+**URL:** https://datenschutz-kroes.at/datenschutz-blog/datenklassifizierung-nis2-ki/
+**Veröffentlicht:** 09.12.2026
+**Inhalt:** Vier Schutzklassen, klare Rollen, pragmatischer Umgang mit Altdaten: wie Sie Daten nach NIS2 klassifizieren und daraus verbindliche Regeln für ChatGPT, Copilot und andere KI Dienste ableiten. Für Österreich und Deutschland.
+
+---
+
 # Footer (alle Seiten identisch)
 
-**Tagline:** Externer Datenschutzbeauftragter für KMU & Mittelstand. — Zertifiziert. Persönlich. Verlässlich.
-**Zertifikat:** WIFI WKO — Zertifiziert nach ÖVE/ÖNORM EN ISO/IEC 17024
+**Tagline:** Externer Datenschutzbeauftragter für KMU und Mittelstand. Zertifiziert. Persönlich. Verlässlich.
+**Zertifikat:** WIFI WKO, zertifiziert nach ÖVE/ÖNORM EN ISO/IEC 17024
 
 **Spalten:**
-- **Leistungen:** Externer DSB · DSGVO-Erstanalyse · Mitarbeiterschulungen · Dokumentation · Datenschutz-Folgenabschätzung · Incident Response
-- **Unternehmen:** Alexander Kroes · Prozess · FAQ · Kontakt
-- **Kontakt:** info@datenschutz-kroes.at · Kufstein, Tirol
+- **Leistungen:** Externer DSB · Pakete und Preise · DSGVO Erstanalyse · Mitarbeiterschulungen · Dokumentation · Datenschutz Folgenabschätzung · Incident Response · Partnerprogramm
+- **Unternehmen:** Alexander Kroes · Blog · Webinare und Videos · Fallbeispiele · Karriere · Presse · Kontakt
+- **Regionen:** Datenschutz Tirol · Datenschutz Salzburg · Datenschutz Rosenheim · Datenschutz München
+- **Branchen:** Steuerberatung · Arztpraxen · Handwerk
+- **Kontakt:** info@datenschutz-kroes.at · Unterer Stadtplatz 11, 6330 Kufstein, Tirol
 
 **Social:** Facebook · YouTube · Instagram
 **Copyright:** © 2026 Datenschutz Kroes

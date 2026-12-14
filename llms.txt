@@ -1,16 +1,20 @@
 # Datenschutz Kroes
 
-> Externer Datenschutzbeauftragter für kleine und mittlere Unternehmen in Tirol, Salzburg, Rosenheim und München. Inhaber Alexander Kroes, zertifiziert nach ISO/IEC 17024 (WIFI WKO). Feste Monatspauschalen ab 290 Euro.
+> Externer Datenschutzbeauftragter aus Kufstein für kleine und mittlere Unternehmen in Tirol, Salzburg, Rosenheim und München. Inhaber Alexander Kroes, zertifiziert nach ISO/IEC 17024 (WIFI WKO). Feste Monatspauschalen ab 290 Euro.
 
 ## Leistungen
 - Externer Datenschutzbeauftragter (DSB) mit Monatspauschale
 - Datenschutz Flatrate in vier Paketen nach Mitarbeiterzahl
 - DSGVO Audit, Verarbeitungsverzeichnis, Datenschutz Folgenabschätzung
-- Mitarbeiterschulungen und Seminare zu DSGVO und NIS2
+- Mitarbeiterschulungen sowie Seminare zu DSGVO und NIS2 für Geschäftsführungen
 - Begleitung bei Datenschutzvorfällen inklusive Meldung an die Behörde
+- Informationssicherheit, NIS2 Umsetzung und KI Governance für KMU
 
 ## Region
-Österreich: Tirol, Salzburg. Deutschland: Rosenheim, München.
+Sitz im Bezirk Kufstein, Büro in Kufstein (Tirol).
+Österreich: Kufstein, Wörgl, Innsbruck, ganz Tirol, Salzburg und Salzburger Land.
+Deutschland: Rosenheim, Wasserburg, Prien, München und Großraum München.
+Seminare vor Ort in Kufstein, Salzburg, Rosenheim und München, außerdem inhouse und online.
 
 ## Preise
 - Paket S bis 20 Mitarbeiter: 290 Euro pro Monat
@@ -18,7 +22,9 @@
 - Paket L bis 100 Mitarbeiter: 990 Euro pro Monat
 - Paket XL über 100 Mitarbeiter: ab 1.500 Euro pro Monat
 - Alle Preise netto zuzüglich gesetzlicher MwSt.
-- Im ersten Monat einmalige Setup-Gebühr für Initial-Audit, Verarbeitungsverzeichnis und Bestellungsmeldung
+- Im ersten Monat einmalige Setup Gebühr für Initial Audit, Verarbeitungsverzeichnis und Bestellungsmeldung
+- DSGVO Seminar: 3 Stunden, 350 Euro zuzüglich MwSt.
+- NIS2 Schulung: 4 Stunden, 450 Euro zuzüglich MwSt.
 - Strategiegespräch unverbindlich
 
 ## Unternehmen
@@ -30,27 +36,59 @@ Firmenbuch: FN 639208 m, Landesgericht Innsbruck
 
 ## Wichtige Seiten
 - Startseite: https://datenschutz-kroes.at/
-- Externer Datenschutzbeauftragter: https://datenschutz-kroes.at/externer-datenschutzbeauftragter/
+- Externer Datenschutzbeauftragter (Pflicht, Kosten, Aufgaben): https://datenschutz-kroes.at/externer-datenschutzbeauftragter/
 - Preise und Pakete: https://datenschutz-kroes.at/datenschutz-flatrate.html
-- Tirol: https://datenschutz-kroes.at/tirol/
+- Fallbeispiele aus der Praxis: https://datenschutz-kroes.at/fallbeispiele.html
+- Downloads (Checklisten, Vorlagen, Pressemitteilungen): https://datenschutz-kroes.at/downloads.html
+- Benennungsurkunde für den Datenschutzbeauftragten: https://datenschutz-kroes.at/benennungsurkunde.html
+- Presse: https://datenschutz-kroes.at/presse.html
+- Karriere: https://datenschutz-kroes.at/karriere.html
+- Newsletter Leseprobe: https://datenschutz-kroes.at/newsletter-leseprobe.html
+- Impressum: https://datenschutz-kroes.at/impressum.html
+- Datenschutzerklärung: https://datenschutz-kroes.at/datenschutz.html
+
+## Regionen
+- Tirol (Innsbruck, Kufstein, Wörgl): https://datenschutz-kroes.at/tirol/
 - Salzburg: https://datenschutz-kroes.at/salzburg/
 - Rosenheim: https://datenschutz-kroes.at/rosenheim/
 - München: https://datenschutz-kroes.at/muenchen/
+
+## Branchen
 - Arztpraxen: https://datenschutz-kroes.at/arztpraxen/
 - Handwerk: https://datenschutz-kroes.at/handwerk/
 - Steuerberater: https://datenschutz-kroes.at/steuerberater/
-- DSGVO Seminar Österreich: https://datenschutz-kroes.at/dsgvo-seminar-oesterreich.html
-- DSGVO Seminar Deutschland: https://datenschutz-kroes.at/dsgvo-seminar-deutschland.html
-- NIS2 Seminar Österreich: https://datenschutz-kroes.at/nis2-seminar-oesterreich.html
-- NIS2 Schulung Deutschland: https://datenschutz-kroes.at/nis2-seminar-deutschland.html
-- Webinare & Videos: https://datenschutz-kroes.at/webinare/
-- Webinar NIS 2, Nachweise der Geschäftsführung in Österreich (PECB Regional Webinar, 19.11.2026, 49 Min.): https://datenschutz-kroes.at/webinare/nis2-nachweise-geschaeftsfuehrung-oesterreich/
-- Blog: https://datenschutz-kroes.at/datenschutz-blog/
-- Blogbeitrag "Schreiben der Datenschutzbehörde erhalten?" (Leitfaden für Österreich und Deutschland mit Checkliste): https://datenschutz-kroes.at/datenschutz-blog/schreiben-datenschutzbehoerde-richtig-reagieren/
-- Blogbeitrag "Cyberangriff über den Zulieferer" (Pflichten aus NIS2, DSGVO, CRA und DORA, Meldefristen und Absicherung der Lieferkette, mit Checkliste): https://datenschutz-kroes.at/datenschutz-blog/cyberangriff-zulieferer-lieferkette-absichern/
-- Blogbeitrag "Datenklassifizierung nach NIS2" (vier Schutzklassen, Rollen, Umgang mit Altdaten und Regeln für die Nutzung von KI Diensten wie ChatGPT und Copilot, mit Checkliste): https://datenschutz-kroes.at/datenschutz-blog/datenklassifizierung-nis2-ki/
-- Downloads: https://datenschutz-kroes.at/downloads.html
-- Impressum: https://datenschutz-kroes.at/impressum.html
+
+## Seminare und Webinare
+- DSGVO Seminar Österreich (Kufstein, Salzburg, inhouse): https://datenschutz-kroes.at/dsgvo-seminar-oesterreich.html
+- DSGVO Seminar Deutschland (Rosenheim, München, inhouse): https://datenschutz-kroes.at/dsgvo-seminar-deutschland.html
+- NIS2 Schulung Österreich nach § 31 NISG 2026: https://datenschutz-kroes.at/nis2-seminar-oesterreich.html
+- NIS2 Schulung Deutschland nach § 38 Abs. 3 BSIG: https://datenschutz-kroes.at/nis2-seminar-deutschland.html
+- Webinare und Videos: https://datenschutz-kroes.at/webinare/
+- Webinar NIS2, Nachweise der Geschäftsführung in Österreich (PECB Regional Webinar, 19.11.2026, 49 Min.): https://datenschutz-kroes.at/webinare/nis2-nachweise-geschaeftsfuehrung-oesterreich/
+
+## Blog
+- Blogübersicht: https://datenschutz-kroes.at/datenschutz-blog/
+- Datenklassifizierung nach NIS2, Grundlage für sichere KI Nutzung (09.12.2026): https://datenschutz-kroes.at/datenschutz-blog/datenklassifizierung-nis2-ki/
+- Cyberangriff über den Zulieferer, Pflichten und Absicherung der Lieferkette (04.12.2026): https://datenschutz-kroes.at/datenschutz-blog/cyberangriff-zulieferer-lieferkette-absichern/
+- Schreiben der Datenschutzbehörde erhalten? Leitfaden für Österreich und Deutschland (20.11.2026): https://datenschutz-kroes.at/datenschutz-blog/schreiben-datenschutzbehoerde-richtig-reagieren/
+- Datenschutz Folgenabschätzung (DSFA), wann Pflicht und wie vorgehen (07.10.2026): https://datenschutz-kroes.at/datenschutz-blog/datenschutz-folgenabschaetzung-dsfa-kmu/
+- IT Sicherheitskonzept erstellen in 7 Schritten (29.09.2026): https://datenschutz-kroes.at/datenschutz-blog/it-sicherheitskonzept-erstellen-7-schritte/
+- CRA Meldepflichten ab 11. September 2026 (12.09.2026): https://datenschutz-kroes.at/datenschutz-blog/cyber-resilience-act-cra-meldepflichten-september-2026/
+- Cookie Banner und die Schaltfläche „Alles ablehnen“ (07.09.2026): https://datenschutz-kroes.at/datenschutz-blog/cookie-banner-brauchen-alles-ablehnen-schaltflaeche/
+- KI Inhalte kennzeichnen nach Art. 50 AI Act ab 2. August 2026 (23.07.2026): https://datenschutz-kroes.at/datenschutz-blog/ki-kennzeichnungspflicht-ai-act-august-2026/
+- DSGVO konforme KI Plattformen für Unternehmen (18.06.2026): https://datenschutz-kroes.at/datenschutz-blog/dsgvo-konforme-ki-plattformen-unternehmen/
+- Datenschutz im Steuerrecht (16.06.2026): https://datenschutz-kroes.at/datenschutz-blog/datenschutz-steuerrecht-was-zu-beachten/
+- Die 10 wichtigsten Prüfbereiche der Datenschutzbehörden (05.06.2026): https://datenschutz-kroes.at/datenschutz-blog/pruefbereiche-datenschutzbehoerden/
+- Was ist ein Datenschutz Audit und was kostet er? (01.06.2026): https://datenschutz-kroes.at/datenschutz-blog/was-ist-ein-datenschutz-audit/
+- Lieferketten Compliance, Überblick und Pflichten (27.05.2026): https://datenschutz-kroes.at/datenschutz-blog/lieferketten-compliance-sorgfaltspflichten/
+- Was ist ein ISMS? (20.05.2026): https://datenschutz-kroes.at/datenschutz-blog/isms-informationssicherheitsmanagement-erklaert/
+- DORA, die EU Verordnung zur digitalen Betriebsstabilität (13.05.2026): https://datenschutz-kroes.at/datenschutz-blog/dora-verordnung-digitale-betriebsstabilitaet/
+- DSGVO Compliance in 5 Schritten für KMU (06.05.2026): https://datenschutz-kroes.at/datenschutz-blog/dsgvo-compliance-5-schritte-kmu/
+- Meta Bußgeld 1,2 Mrd. Euro, drei Lehren für KMU (22.04.2026): https://datenschutz-kroes.at/datenschutz-blog/meta-bussgeld-12-milliarden-lehren-kmu/
+- Datenschutz im Handwerk, 7 Fallstricke (08.04.2026): https://datenschutz-kroes.at/datenschutz-blog/datenschutz-im-handwerk-7-fallstricke/
+- NIS2 Richtlinie, was österreichische KMU umsetzen müssen (25.03.2026): https://datenschutz-kroes.at/datenschutz-blog/nis2-richtlinie-was-kmu-umsetzen-muessen/
+- KI und Datenschutz, ChatGPT und Copilot DSGVO konform einsetzen (11.03.2026): https://datenschutz-kroes.at/datenschutz-blog/ki-und-datenschutz-dsgvo-konform-einsetzen/
+- KI und Claude DSGVO konform einsetzen (25.02.2026): https://datenschutz-kroes.at/datenschutz-blog/ki-und-claude-dsgvo-konform-einsetzen/
 
 ## Ausführlich
 - Vollständige Fassung: https://datenschutz-kroes.at/llms-full.txt
